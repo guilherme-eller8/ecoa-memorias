@@ -30,9 +30,9 @@ export const CIDADE = "Belo Horizonte";
 export const RESPONSAVEL = "Guilherme Rocha Eller Miranda";
 // Como o fundador assina a seção dos livros dos avós (nome curto, em itálico)
 export const ASSINATURA_FUNDADOR = "Guilherme Eller";
-// Link de pagamento do Asaas (Pix e cartão), no formato https://www.asaas.com/c/xxxxxxxx. É o destino dos
-// botões de interesse do colofão e do fecho. Vazio: os botões caem no WhatsApp com a mensagem pronta.
-export const CHECKOUT_URL = "";
+// A página de compra da plataforma (Pix e cartão). É o destino dos botões de interesse do colofão e do
+// fecho. Vazio: os botões caem no WhatsApp com a mensagem pronta.
+export const CHECKOUT_URL = "https://app.ecoa-memorias.com.br/comprar";
 export const LINKEDIN_URL =
   "https://www.linkedin.com/in/guilherme-eller-940ab583/";
 
