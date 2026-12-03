@@ -24,7 +24,7 @@ Edição de Natal 2026:
 - Frete à parte, pago só no envio do livro, pelo valor da entrega para o CEP.
 
 ## Fase atual: venda por link de pagamento
-- O checkout é um link de pagamento externo (`CHECKOUT_URL`; vazio enquanto não configurado). O site não processa pagamento.
+- O checkout é a página de compra da plataforma (`CHECKOUT_URL` = https://app.ecoa-memorias.com.br/comprar, desde 03/12). Este site não processa pagamento.
 - O CTA "Quero começar" (`CTA_TEXTO`): no hero, rola até o preço; no colofão e no fecho, abre o checkout. Sem `CHECKOUT_URL`, abre o WhatsApp com a mensagem pronta.
 - O formulário ("Prefere conversar antes?") grava um lead para quem quer falar antes de pagar.
 - Não construa cadastro pós-compra, login de cliente nem área do cliente sem pedido explícito.
@@ -59,7 +59,7 @@ LIVROS_NA_EDICAO = 10
 CTA_TEXTO = "Quero começar"        // texto de todo botão de interesse
 PRECO_LIVRO = 467                  // plano de um ano; exibir "R$ 38,92 por mês" + "R$ 467, cobrados de uma vez"
 MESES_DO_PLANO = 12                // só para o equivalente por mês
-CHECKOUT_URL = ""                  // link de pagamento; vazio = botões caem no WhatsApp
+CHECKOUT_URL = "https://app.ecoa-memorias.com.br/comprar" // vazio = botões caem no WhatsApp
 PRAZO_DEVOLUCAO_DIAS = 30          // devolução integral, contada do pagamento, se o livro não foi impresso
 DEVOLUCAO_SEM_IMPRESSAO = 149      // quem conta parou e a família preferiu o PDF
 PARCELAS_SEM_JUROS = 3             // cartão sem juros
