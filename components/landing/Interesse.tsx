@@ -1,8 +1,6 @@
 import type { CSSProperties } from "react";
 import { Section } from "@/components/ui/Section";
 import {
-  DATA_PRIMEIRA_PAGINA,
-  formatarData,
   formatarParcela,
   formatarPreco,
   FORMATO_NOME,
@@ -18,18 +16,17 @@ import { FormInteresse } from "./FormInteresse";
 
 const ordem = (n: number) => ({ "--ordem": n }) as CSSProperties;
 
-const DIA = formatarData(DATA_PRIMEIRA_PAGINA).split(" ")[0];
 // A garantia é o item que tira o risco da decisão: pesa um pouco mais que os outros
-const GARANTIA =
-  "Você só paga se gostar dela. Se não gostar, ela fica com vocês.";
+const GARANTIA = "Sete dias para desistir, com devolução integral.";
 
-// Tudo o que o preço cobre, em três tempos: o que vem antes de pagar, o que acontece durante o prazo
-// e o que fica com a família no fim. A ordem do tempo responde "por quanto tempo vale".
+// Tudo o que o preço cobre, em três tempos: o começo, o que acontece durante o prazo e o que fica com a
+// família no fim. A ordem do tempo responde "por quanto tempo vale".
 const TEMPOS: { titulo: string; itens: string[] }[] = [
   {
-    titulo: "Antes de pagar",
+    titulo: "No começo",
     itens: [
-      `O cartão para entregar na ceia e a primeira página no dia ${DIA}, em PDF.`,
+      "Vocês escolhem as perguntas, ou usam as nossas.",
+      "Um cartão em PDF para dar a notícia e as boas-vindas a quem conta.",
       GARANTIA,
     ],
   },
@@ -53,9 +50,9 @@ const TEMPOS: { titulo: string; itens: string[] }[] = [
 ];
 
 /**
- * O colofão da edição e o formulário, numa tela só no desktop. Na folha (8 colunas), o preço em cima,
- * com a âncora de janeiro e a divisão entre irmãos ao lado; embaixo, o que o valor cobre em três tempos,
- * cada um com um título que se lê de passagem. O formulário fica nas 4 colunas restantes.
+ * O colofão da edição e o formulário, numa tela só no desktop. Na folha (8 colunas), o preço de Natal em
+ * parcelas, com o preço de janeiro (também em parcelas) e a divisão entre irmãos ao lado; embaixo, o que o
+ * valor cobre em três tempos. O formulário fica nas 4 colunas restantes.
  */
 export function Interesse() {
   return (
@@ -80,28 +77,32 @@ export function Interesse() {
               . Frete à parte.
             </p>
           </div>
-          <div className="text-pequeno text-tinta-2 max-w-[44ch] lg:max-w-[34ch] lg:pb-1.5">
-            {/* O preço de depois, que vale de verdade: ancora sem preço riscado */}
-            <p>
-              Este é o preço da primeira edição. A partir de{" "}
-              {PRECO_DEPOIS_A_PARTIR}, o livro passa a custar{" "}
+          <div className="max-w-[44ch] lg:max-w-[30ch] lg:pb-1.5">
+            {/* O desconto de Natal contra o preço que vale de verdade em janeiro: sem "de/por" e sem riscado */}
+            <p className="text-destaque font-medium">Preço de Natal</p>
+            <p className="text-pequeno mt-1.5">
+              A partir de {PRECO_DEPOIS_A_PARTIR}, o livro passa a custar{" "}
               <span className="whitespace-nowrap">
-                {formatarPreco(PRECO_DEPOIS)}
+                {PARCELAS_MAX}x de {formatarParcela(PRECO_DEPOIS)}
+              </span>{" "}
+              <span className="whitespace-nowrap">
+                ({formatarPreco(PRECO_DEPOIS)})
               </span>
               .
             </p>
-            {/* Presente de irmãos: o valor dividido, sem desconto e sem preço riscado */}
-            <p className="mt-2">
+            {/* Presente de irmãos: a parcela dividida, sem desconto e sem preço riscado */}
+            <p className="text-pequeno text-tinta-2 mt-2">
               Entre três irmãos, fica em cerca de{" "}
               <span className="whitespace-nowrap">
-                {formatarPreco(Math.round(PRECO_LIVRO / 3))}
+                {formatarPreco(Math.round(PRECO_LIVRO / PARCELAS_MAX / 3))} por
+                mês
               </span>{" "}
               para cada um.
             </p>
           </div>
         </div>
 
-        {/* O que vem no preço, na ordem do tempo: antes de pagar, durante o prazo, no fim */}
+        {/* O que vem no preço, na ordem do tempo: o começo, durante o prazo, no fim */}
         <h3 className="sr-only">Neste valor, vocês recebem</h3>
         <div className="mt-10 grid gap-9 md:mt-12 lg:grid-cols-[1fr_1.3fr_1fr] lg:gap-8">
           {TEMPOS.map((t) => (

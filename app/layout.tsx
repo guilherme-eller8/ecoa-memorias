@@ -3,14 +3,7 @@ import { Caveat, Newsreader } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { CliquesCta } from "@/components/ui/CliquesCta";
 import { Entrada } from "@/components/ui/Entrada";
-import {
-  DATA_PRIMEIRA_PAGINA,
-  formatarData,
-  MARCA,
-  PERGUNTAS_DE_NATAL,
-  porExtenso,
-  SITE_URL,
-} from "@/lib/config";
+import { MARCA, PRAZO_PARA_CONTAR, SITE_URL } from "@/lib/config";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -40,7 +33,7 @@ const caveat = Caveat({
 
 const TITULO = `${MARCA} · Livro de memórias contado por áudio`;
 // A frase de apoio do hero
-const DESCRICAO = `Começa na ceia de Natal: ${porExtenso(PERGUNTAS_DE_NATAL)} perguntas no WhatsApp e, no dia ${formatarData(DATA_PRIMEIRA_PAGINA)}, a primeira página do livro, com a voz de quem conta. Se a família gostar, as histórias, as fotos e as mensagens viram um livro de capa dura.`;
+const DESCRICAO = `Quem conta responde por áudio no WhatsApp, no próprio ritmo, por até ${PRAZO_PARA_CONTAR}. As histórias, as fotos, as mensagens da família e a voz viram um livro de capa dura, com QR codes que tocam a voz.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

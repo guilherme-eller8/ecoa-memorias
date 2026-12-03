@@ -2,16 +2,14 @@
 export const MARCA = "Ecoa Memórias";
 export const EDICAO = "natal-2026";
 export const LIVROS_NA_EDICAO = 10;
-// O começo acontece na ceia: perguntas antes do Natal e a primeira página, grátis, no dia 26
-export const PERGUNTAS_DE_NATAL = 3; // exibir por extenso: "três perguntas"
-export const DATA_PRIMEIRA_PAGINA = "2026-12-26"; // exibir como "26 de dezembro"
 // O texto de todo botão de interesse (hero, formulário, fecho): diz o próximo passo
 export const CTA_TEXTO = "Quero começar";
-export const PRECO_LIVRO = 467; // exibir como "R$ 467"
-// O preço que vale depois desta primeira edição. Só no colofão. Tem que ser o preço cobrado de verdade:
-// anunciar um preço futuro que não acontece é propaganda enganosa.
-export const PRECO_DEPOIS = 697; // exibir como "R$ 697"
-export const PRECO_DEPOIS_A_PARTIR = "janeiro"; // "A partir de janeiro, o livro passa a custar R$ 697."
+// Preço de Natal: o desconto vale até o fim do ano. Pago antes de começar (não há etapa grátis).
+export const PRECO_LIVRO = 467; // exibir em parcelas: "12x de R$ 38,92"; o total vem menor
+// O preço a partir de janeiro. Tem que ser o preço cobrado de verdade: anunciar um preço futuro que não
+// acontece é propaganda enganosa. Nunca como "de R$ 799 por R$ 467" nem riscado: 799 ainda não foi cobrado.
+export const PRECO_DEPOIS = 799; // exibir em parcelas: "12x de R$ 66,58"
+export const PRECO_DEPOIS_A_PARTIR = "janeiro";
 // Devolvido quando quem conta para no meio e a família prefere o livro em PDF, sem impressão
 export const DEVOLUCAO_SEM_IMPRESSAO = 149;
 export const PARCELAS_MAX = 12;

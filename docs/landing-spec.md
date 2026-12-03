@@ -10,7 +10,7 @@ O visitante sai com três certezas:
 2. É leve para quem presenteia: a Ecoa cuida das perguntas, dos lembretes e da edição.
 3. O resultado é um objeto bonito, que a família inteira vai guardar.
 
-**Teste dos 5 segundos (celular, primeira tela):** é um livro de capa dura com a voz de quem conta; tudo acontece pelo WhatsApp; começa na ceia de Natal; a primeira página é por nossa conta; o botão está à vista. (O preço fica no colofão desde 3/11.)
+**Teste dos 5 segundos (celular, primeira tela):** é um livro de capa dura com a voz de quem conta; tudo acontece pelo WhatsApp; até um ano para contar, no ritmo de quem conta; o botão está à vista. (O preço fica no colofão desde 3/11.)
 
 ---
 
@@ -105,7 +105,7 @@ Duas colunas no desktop: título e texto à esquerda, a capa à direita já na a
 - H1 (22/11, aprovado): "O livro do seu pai, na voz dele." Quebra depois da vírgula (2 linhas em 390 e 1440). A pessoa e o pronome trocam juntos: do seu pai / dele, da sua mãe / dela, do seu avô / dele, da sua avó / dela, do seu tio / dele, da sua tia / dela (a cada 2,2 s, duas voltas, para em "do seu pai"; as opções ficam empilhadas na mesma célula, então nada reflui; leitor de tela ouve a lista inteira; sem JS fica "do seu pai, na voz dele."; com movimento reduzido, só o esmaecer). Antes: "As histórias da sua família num livro, com fotos e a voz de quem viveu."
 - Frase de apoio (24/11, aprovado): "Quem conta só responde por áudio no WhatsApp, sem instalar nada. As histórias, as fotos e a voz viram um livro de capa dura." (A troca da pessoa fica no título.)
 - Botão (24/11): "Quero começar" (`CTA_TEXTO`) → wa.me em nova aba com "Oi! Vi o site da Ecoa e quero começar o livro."
-- Fatos (24/11), numa linha só em tamanho pequeno abaixo do botão (no celular, um por linha, sem o ponto): "Começa na ceia de Natal · A primeira página é por nossa conta". Sem prazo de inscrição. O preço fica só no colofão (seção 8).
+- Fatos (24/11), numa linha só em tamanho pequeno abaixo do botão (no celular, um por linha, sem o ponto): "Tudo pelo WhatsApp · Até um ano para contar" (03/12: saiu a primeira página grátis; tudo começa no pagamento). Sem prazo de inscrição. O preço fica só no colofão (seção 8).
 - Visual: LiveCover grande, entreaberta, com o áudio de WhatsApp encostado. Fundo polen liso, com o grão de papel. Sem gradiente.
 
 > **Enxugamento de 24/11 (aprovado):** saíram a seção 2b "O valor" (o título foi para a seção 5) e a seção 3 "O que você recebe" (a capa anotada repetia o hero e as seções 5 e 6; a ficha do livro foi para o colofão). Ordem atual: hero → 2c origem → 4 como funciona → 5 a voz → 6 surpresa → 7 perguntas → 8 colofão → 9 FAQ → 10 fecho. No celular, de 13,2 para 10 telas; o preço aparece na 6ª.
@@ -122,16 +122,16 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - Fotos reais, 3:4, `.photo`, lado a lado, a segunda 64px mais baixa: "O livro do meu avô Jair." (`livro-avo-jair`, o livro na mão) e "O livro da minha avó Nelma." (`livro-avo-nelma`, a capa). Sem o arquivo, o quadro some.
 - Única exceção à regra "fotos não recebem nomes": estas não são ilustrativas.
 
-## 4. Como funciona (#como-funciona) (refeita em 24/11; página dupla em 24/11)
-- H2: "Começa na ceia de Natal."
-- A barra de 6px com três marcas, cada uma em cima do seu passo (desktop): "Na ceia", "26 de dezembro", "O livro".
+## 4. Como funciona (#como-funciona) (03/12: simula só o que acontece depois do pagamento; sem ceia nem primeira página grátis)
+- H2: "Do primeiro áudio ao livro."
+- A barra de 6px com três marcas, cada uma em cima do seu passo (desktop): "Depois de pagar", "Ao longo do ano", "O livro".
 - Três passos em `<ol>`. No desktop, 3 + 6 + 3 colunas: o do meio é mais largo para a página dupla ser legível. No celular, lista vertical; a capa do terceiro passo some.
 
 | Título | Texto | Visual |
 |---|---|---|
-| "Na ceia, grave um caso." | "Peça para quem conta lembrar uma história e grave no celular. Se precisar, mandamos três perguntas para puxar a conversa. Depois, mande o áudio no nosso WhatsApp." | WhatsAppChat: "24 de dezembro", áudio de 4:07 e "gravei o vô contando como conheceu a vó" |
-| "No dia 26, vira a primeira página." | "O áudio volta editado por uma pessoa: a história inteira, com foto e o QR code que toca a voz. Chega em PDF no seu WhatsApp, por nossa conta." | `PaginaSolta`, duas folhas A5: à esquerda a foto `antiga-casamento`; à direita "I", o QR "ouça a voz", "Como conheci a sua avó", "1961" e três parágrafos (o baile em Divinópolis, os pés pisados, os sábados até o casamento). No celular, uma folha só com a foto dentro. |
-| "Gostou? O livro continua." | "Vocês têm até um ano para contar mais histórias, no ritmo de quem conta. Cada uma chega a um grupo só da família, e vocês decidem quando fechar o livro." | BookCover vinho "Caminhos que percorri" (só do tablet para cima) |
+| "A primeira pergunta chega." | "Vocês escolhem as perguntas, ou usam as nossas. Damos as boas-vindas a quem conta e, quando a pessoa topa, as perguntas chegam pelo WhatsApp. Ela responde por áudio, quando puder." | WhatsAppChat: "Hoje", "Que bom que o senhor topou! Para começar: como o senhor conheceu a vó?" e a resposta em áudio de 4:07 |
+| "Cada história vira uma página." | "O áudio chega no mesmo dia ao grupo da família. Depois, volta editado por uma pessoa: a história inteira, com foto e o QR code que toca a voz." | `PaginaSolta`, duas folhas A5: à esquerda a foto `antiga-casamento`; à direita "I", o QR "ouça a voz", "Como conheci a sua avó", "1961" e três parágrafos. No celular, uma folha só com a foto dentro. |
+| "Vocês fecham, o livro chega." | "Vocês têm até um ano, contado do pagamento, para contar as histórias. Quando decidirem fechar, mandamos a prova, e o livro de capa dura chega em casa." | BookCover vinho "Caminhos que percorri" (só do tablet para cima) |
 
 ## 5. A voz em cada página (#livro, alvo do link "O livro" do cabeçalho)
 - Fundo papel (um degrau mais claro que o polen).
@@ -174,13 +174,14 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - Logo abaixo, em tamanho pequeno (22/11): "Entre três irmãos, fica em cerca de R$ 156 para cada um." (`PRECO_LIVRO` / 3, arredondado)
 - (2/11) Sem linha de exemplares extras: quem pedir recebe o contato da gráfica e encomenda direto, sem cobrança da Ecoa.
 - (24/11) Sem escassez e sem prazo: "Só 10 vagas nesta edição…" e "São poucas porque…" saíram a pedido do fundador.
-- A garantia, no fim da folha (3/11): "O começo é por nossa conta. Você só paga se gostar da primeira página. Se não gostar, ela fica com vocês."
+- (03/12) A garantia da primeira página grátis saiu: o pagamento vem antes de tudo. A garantia agora é o arrependimento de 7 dias.
 
 
-**Colofão (03/12, versão atual).** No desktop, a folha ocupa 8 colunas e o formulário 4, sem sticky: tudo cabe numa tela de 1440×900. Na folha:
-- Em cima, o preço ("12x de R$ 38,92" e "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."). Ao lado (desktop) ou logo abaixo (tablet e celular), em tamanho pequeno e `--tinta-2`: "Este é o preço da primeira edição. A partir de janeiro, o livro passa a custar R$ 697." · "Entre três irmãos, fica em cerca de R$ 156 para cada um."
-- Embaixo, o que o valor cobre em três tempos (três colunas no desktop, empilhados no resto), cada um com título no tamanho de destaque. A ordem do tempo responde "por quanto tempo vale":
-  - **"Antes de pagar"**: "O cartão para entregar na ceia e a primeira página no dia 26, em PDF." · "Você só paga se gostar dela. Se não gostar, ela fica com vocês." (a garantia, em peso 500)
+**Colofão (03/12, versão atual: preço de Natal).** No desktop, a folha ocupa 8 colunas e o formulário 4, sem sticky: tudo cabe numa tela de 1440×900. Na folha:
+- Em cima, o preço em parcelas ("12x de R$ 38,92" e "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."). Ao lado (desktop) ou logo abaixo: "Preço de Natal" (destaque, peso 500) · "A partir de janeiro, o livro passa a custar 12x de R$ 66,58 (R$ 799)." (pequeno, `PRECO_DEPOIS`) · "Entre três irmãos, fica em cerca de R$ 13 por mês para cada um." (pequeno, `--tinta-2`).
+- O desconto aparece só como preço de Natal contra o preço real de janeiro: nunca "de R$ 799 por R$ 467" nem riscado, porque R$ 799 ainda não foi cobrado.
+- Embaixo, o que o valor cobre em três tempos (três colunas no desktop, empilhados no resto), cada um com título no tamanho de destaque:
+  - **"No começo"**: "Vocês escolhem as perguntas, ou usam as nossas." · "Um cartão em PDF para dar a notícia e as boas-vindas a quem conta." · "Sete dias para desistir, com devolução integral." (a garantia, em peso 500)
   - **"Por até um ano"** (`PRAZO_PARA_CONTAR`): "As perguntas no WhatsApp, no ritmo de quem conta." · "Cada história editada por uma pessoa, sem perder o jeito de falar." · "Um grupo só da família, onde cada história chega no mesmo dia." · "As mensagens secretas da família, cada uma numa página, com QR code." · "Vocês decidem quando fechar o livro."
   - **"No fim"**: "O livro de capa dura A5 vertical, com até 80 páginas coloridas em papel couché fosco: de 10 a 20 histórias, com fotos e um QR code que toca a voz." · "A versão digital do livro e os áudios originais ficam com vocês."
 
@@ -192,7 +193,7 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
   - Caixa de aceite obrigatória (2/11): "Li e aceito os Termos de Uso e a Política de Privacidade." (links para /termos e /privacidade em nova aba). Erro: "Para continuar, aceite os Termos e a Política de Privacidade." O lead grava a versão dos Termos (`TERMOS_VERSAO`) e a hora do aceite.
   - Honeypot invisível contra spam.
 - Botão (24/11): "Quero começar" (`CTA_TEXTO`)
-- Microcopy (2/11): "Nada é cobrado agora. Falamos com você só pelo WhatsApp, e você só paga se gostar da primeira página."
+- Microcopy (2/11): "Nada é cobrado agora. Falamos com você só pelo WhatsApp." (03/12)
 - Sucesso: o formulário é substituído por "Recebemos. Em breve falamos com você pelo WhatsApp." e um link secundário "Prefere falar agora? Abrir WhatsApp" (wa.me com a mensagem pré-preenchida abaixo).
 - Mensagem wa.me: "Olá! Quero começar o livro da Ecoa Memórias. Meu nome é [nome]."
 
@@ -204,12 +205,12 @@ Ordem: as objeções mais fortes primeiro (pagamento, desistência, depois do pr
 
 | Aba | Pergunta | Resposta |
 |---|---|---|
-| Pagamento | Quando e como eu pago? | O começo é por nossa conta. No dia 26 de dezembro, você recebe a primeira página do livro. Se gostar, paga de uma vez, no Pix ou no cartão em até 12x sem juros, e o livro continua. Se não gostar, não paga nada, e a página fica com vocês. Depois de pagar, ainda tem 7 dias para desistir, com devolução integral. |
-| Desistência | E se a pessoa não quiser participar, ou parar no meio? | Se não quiser participar, você não paga nada. Se parar no meio, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos R$ 149 (`DEVOLUCAO_SEM_IMPRESSAO`). |
+| Pagamento | Quando e como eu pago? | Você paga para começar, de uma vez: no Pix, ou no cartão em até 12x sem juros. Depois de pagar, ainda tem 7 dias para desistir, com devolução integral. A partir do pagamento, vocês têm até um ano para contar as histórias. |
+| Desistência | E se a pessoa não quiser participar, ou parar no meio? | Se não quiser participar, devolvemos o valor inteiro, desde que nenhuma história tenha sido gravada. Se parar no meio, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos R$ 149 (`DEVOLUCAO_SEM_IMPRESSAO`). |
 | Depois do prazo (3/12) | O que acontece depois de um ano? (`PRAZO_PARA_CONTAR`) | Um ano depois do pagamento, as perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até um ano e três meses (`PRAZO_IMPRESSAO_INCLUSA`) depois do pagamento. Depois disso, ainda dá para imprimir: vocês pagam só a diferença do novo orçamento da gráfica. Se quiserem voltar a contar, dá para reabrir o livro por mais um ano, pelo preço em vigor na época. |
 | Tempo | Quanto tempo leva por dia? | Alguns minutos. Cada áudio costuma ter entre 2 e 5 minutos, e dá para responder quando quiser. |
 | WhatsApp | Quem conta as histórias precisa saber mexer no celular? | Se manda áudio no WhatsApp, já sabe tudo o que precisa. Se preferir, também é possível gravar por uma ligação. |
-| O presente | Como a pessoa fica sabendo do presente? | Quem dá a notícia é você, do seu jeito. Para a ceia, mandamos um cartão em PDF com o nome de quem vai contar, para você imprimir ou mostrar na mesa (`scripts/cartao-ceia.mjs`). Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa. |
+| O presente | Como a pessoa fica sabendo do presente? | Quem dá a notícia é você, do seu jeito. Mandamos um cartão em PDF com o nome de quem vai contar, para você imprimir ou mostrar no dia (`scripts/cartao-presente.mjs`). Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa. |
 | Seu trabalho | Vai dar trabalho para mim? | Não. Você escolhe as perguntas (ou deixa com a gente) e envia algumas fotos. Do resto cuidamos nós, inclusive das mensagens da família: você nos passa os contatos, e os convites e os lembretes ficam com a gente. |
 | Edição | Quem edita as histórias? Fica fiel ao que foi contado? | Uma pessoa ouve e edita cada história, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse. A família lê tudo e pode pedir ajustes antes da impressão. O preço cobre até 80 páginas (`PAGINAS_LIVRO`); se passar disso, as páginas a mais são orçadas com a gráfica e somadas antes de imprimir. |
 | Frete | Entregam em todo o Brasil? O frete está incluso? | Entregamos em todo o Brasil. O frete é à parte e calculado para o seu CEP. |

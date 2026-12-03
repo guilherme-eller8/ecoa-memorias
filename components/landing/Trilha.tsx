@@ -7,7 +7,7 @@ type TrilhaProps = {
 };
 
 /**
- * A barra de 6px "Na ceia → 26 de dezembro → O livro" e os três momentos.
+ * A barra de 6px "Depois de pagar → Ao longo do ano → O livro" e os três momentos.
  * Do tablet para cima, cada marca fica em cima do seu momento; no celular, os momentos descem em lista.
  * Nada rola de lado: quem lê pelo celular vê os três sem precisar deslizar.
  */

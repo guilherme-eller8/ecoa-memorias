@@ -222,8 +222,7 @@ export function FormInteresse() {
         {CTA_TEXTO}
       </Button>
       <p className="text-pequeno mt-4 max-w-[44ch]">
-        Nada é cobrado agora. Falamos com você só pelo WhatsApp, e você só paga
-        se gostar da primeira página.
+        Nada é cobrado agora. Falamos com você só pelo WhatsApp.
       </p>
     </form>
   );
