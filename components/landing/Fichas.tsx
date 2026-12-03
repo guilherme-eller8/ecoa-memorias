@@ -12,6 +12,7 @@ import {
   formatarPreco,
   PAGINAS_LIVRO,
   PARCELAS_MAX,
+  PARCELAS_SEM_JUROS,
   PRAZO_DEVOLUCAO_DIAS,
   PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
@@ -25,7 +26,7 @@ const FICHAS: Ficha[] = [
   {
     aba: "Pagamento",
     pergunta: "Quando e como eu pago?",
-    resposta: `Você paga para começar, de uma vez: no Pix, ou no cartão em até ${PARCELAS_MAX}x sem juros. Depois de pagar, tem até ${PRAZO_DEVOLUCAO_DIAS} dias para desistir, por qualquer motivo, com devolução integral, se o livro ainda não foi para a impressão. A partir do pagamento, vocês têm até ${PRAZO_PARA_CONTAR} para contar as histórias.`,
+    resposta: `Você paga para começar, de uma vez: no Pix, ou no cartão em até ${PARCELAS_SEM_JUROS}x sem juros ou em até ${PARCELAS_MAX}x com os juros da maquininha. Depois de pagar, tem até ${PRAZO_DEVOLUCAO_DIAS} dias para desistir, por qualquer motivo, com devolução integral, se o livro ainda não foi para a impressão. A partir do pagamento, vocês têm até ${PRAZO_PARA_CONTAR} para contar as histórias.`,
   },
   {
     aba: "Desistência",
@@ -46,14 +47,13 @@ const FICHAS: Ficha[] = [
   {
     aba: "WhatsApp",
     pergunta: "Quem conta as histórias precisa saber mexer no celular?",
-    resposta:
-      "Se manda áudio no WhatsApp, já sabe tudo o que precisa. Se preferir, também é possível gravar por uma ligação.",
+    resposta: "Se manda áudio no WhatsApp, já sabe tudo o que precisa.",
   },
   {
     aba: "O presente",
     pergunta: "Como a pessoa fica sabendo do presente?",
     resposta:
-      "Quem dá a notícia é você, do seu jeito. Mandamos um cartão em PDF com o nome de quem vai contar, para você imprimir ou mostrar no dia. Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa.",
+      "Quem dá a notícia é você, do seu jeito. Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa.",
   },
   {
     aba: "Seu trabalho",
@@ -64,7 +64,7 @@ const FICHAS: Ficha[] = [
   {
     aba: "Edição",
     pergunta: "Quem edita as histórias? Fica fiel ao que foi contado?",
-    resposta: `Uma pessoa ouve e edita cada história, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse. A família lê tudo e pode pedir ajustes antes da impressão. O preço cobre até ${PAGINAS_LIVRO} páginas; se passar disso, as páginas a mais são orçadas com a gráfica e somadas antes de imprimir.`,
+    resposta: `Uma pessoa ouve e edita cada história, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse. A família lê tudo e pode pedir ajustes antes da impressão. O preço cobre até ${PAGINAS_LIVRO} páginas, o que costuma dar de 10 a 20 histórias; se passar disso, as páginas a mais são orçadas com a gráfica e somadas antes de imprimir.`,
   },
   {
     aba: "Frete",
