@@ -45,9 +45,9 @@ export const WHATSAPP_PRONTO = /^55\d{10,11}$/.test(WHATSAPP_NUMERO);
 export const CNPJ_PRONTO = !CNPJ.startsWith("00.000.000");
 // Depois do "gostei": até um ano para contar, no ritmo de quem conta. A família decide quando fechar
 // e imprimir. Sem renovação automática.
-export const PRAZO_PARA_CONTAR = "um ano"; // exibir como "até um ano"
+export const PRAZO_PARA_CONTAR = "um ano"; // exibir como "até um ano"; contado do pagamento
 // A impressão (até PAGINAS_LIVRO páginas) está no preço se a família fechar o livro até este prazo, contado
-// do pagamento. Depois dele, pedimos novo orçamento à gráfica e somamos o reajuste. Páginas além de
+// do pagamento. Depois dele, novo orçamento da gráfica; a família paga só a diferença. Páginas além de
 // PAGINAS_LIVRO são orçadas com a gráfica e somadas na impressão. Acabado o prazo para contar, não se grava
 // nem edita mais; reabrir é um novo período de um ano, pelo preço em vigor na época (sem garantia do atual).
 export const PRAZO_IMPRESSAO_INCLUSA = "um ano e três meses";
