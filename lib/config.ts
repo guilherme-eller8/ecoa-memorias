@@ -46,10 +46,14 @@ export const CNPJ_PRONTO = !CNPJ.startsWith("00.000.000");
 // Depois do "gostei": até um ano para contar, no ritmo de quem conta. A família decide quando fechar
 // e imprimir. Sem renovação automática.
 export const PRAZO_PARA_CONTAR = "um ano"; // exibir como "até um ano"
+// A impressão está no preço se a família fechar o livro até este prazo (contado do mesmo início do
+// prazo para contar). Depois dele, a impressão continua garantida, com o reajuste que a gráfica aplicar.
+// Acabado o prazo para contar, não se grava nem edita mais; a família pode reabrir o livro (valor combinado).
+export const PRAZO_IMPRESSAO_INCLUSA = "um ano e três meses";
 // Residenciais (/residenciais): o piloto proposto na conversa presencial. Sem preço na página.
 export const PILOTO_MORADORES = { min: 3, max: 5 } as const;
 // Versão dos Termos de Uso aceitos no formulário (gravada no lead). Mudou o texto, muda a data.
-export const TERMOS_VERSAO = "2026-11-24";
+export const TERMOS_VERSAO = "2026-12-03";
 
 export const IMAGES = {
   surpresa: "/images/surpresa-ceia.webp",
