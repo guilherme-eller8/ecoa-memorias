@@ -5,8 +5,15 @@ import s from "./OpenBookSpread.module.css";
 
 type Capitulo = {
   miolo?: undefined;
-  /** Foto antiga da página esquerda. Sem ela, a página abre o capítulo com a pergunta. */
-  foto?: { src: string; alt: string; objectPosition?: string };
+  /** Foto antiga da página esquerda, com legenda opcional. Sem ela, a página abre o capítulo com a pergunta. */
+  foto?: {
+    src: string;
+    alt: string;
+    objectPosition?: string;
+    /** Padrão "4 / 5" (retrato). */
+    proporcao?: string;
+    legenda?: string;
+  };
   /** A pergunta que deu origem ao capítulo, ou a primeira frase de quem conta (sem foto, abre a página esquerda). */
   pergunta: string;
   /** Numeral romano do capítulo (é do livro, não da página). */
@@ -162,15 +169,19 @@ function Capitulo({
     <>
       <div className={`${s.pagina} ${s.esquerda}`}>
         {foto ? (
-          <Foto
-            src={foto.src}
-            alt={foto.alt}
-            tipo="antiga"
-            proporcao="4 / 5"
-            objectPosition={foto.objectPosition}
-            sizes="(min-width: 1280px) 300px, 70vw"
-            className={s.foto}
-          />
+          <figure className={s.figura}>
+            <Foto
+              src={foto.src}
+              alt={foto.alt}
+              tipo="antiga"
+              proporcao={foto.proporcao ?? "4 / 5"}
+              objectPosition={foto.objectPosition}
+              sizes="(min-width: 1280px) 300px, 70vw"
+            />
+            {foto.legenda && (
+              <figcaption className={s.legenda}>{foto.legenda}</figcaption>
+            )}
+          </figure>
         ) : (
           <p className={s.pergunta}>{pergunta}</p>
         )}
@@ -180,7 +191,7 @@ function Capitulo({
       </div>
 
       <article
-        className={`${s.pagina} ${s.direita}`}
+        className={`${s.pagina} ${s.direita} ${s.corrido}`}
         data-vira
         aria-label={`Capítulo ${numeral}: ${titulo}`}
       >

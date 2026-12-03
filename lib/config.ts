@@ -76,6 +76,8 @@ export const IMAGES = {
   // Fotos reais (não ilustrativas) dos livros dos avós do fundador. Sem o arquivo, o quadro some.
   livroAvoJair: "/images/livro-avo-jair.webp",
   livroAvoNelma: "/images/livro-avo-nelma.webp",
+  // Foto de época do Colégio Pitágoras (enviada pelo fundador), na página real do Marcelo (seção 5)
+  colegioPitagoras: "/images/colegio-pitagoras.webp",
 } as const;
 
 export type ImagemChave = keyof typeof IMAGES;

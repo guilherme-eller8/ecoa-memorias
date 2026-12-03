@@ -64,9 +64,11 @@ export default function Privacidade() {
       <Bloco titulo="Com quem compartilhamos">
         <p>
           Só com os serviços que precisamos para trabalhar, chamados de
-          operadores: a hospedagem do site e dos arquivos, o serviço de e-mail e
-          a gráfica que imprime o livro. Cada um recebe apenas o necessário para
-          a sua parte.
+          operadores: a hospedagem do site e dos arquivos, o serviço de e-mail,
+          os serviços automáticos que transcrevem os áudios e ajudam a escrever
+          as histórias, e a gráfica que imprime o livro. Cada um recebe apenas o
+          necessário para a sua parte, e nenhum deles usa o material para outro
+          fim. Alguns desses serviços ficam fora do Brasil.
         </p>
         <p>Não vendemos dados e não os compartilhamos para publicidade.</p>
       </Bloco>

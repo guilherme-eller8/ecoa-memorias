@@ -3,13 +3,15 @@ import { OpenBookSpread } from "@/components/ui/OpenBookSpread";
 import { PhoneAudioPlayer } from "@/components/ui/PhoneAudioPlayer";
 import { QrCode } from "@/components/ui/QrCode";
 import { Section } from "@/components/ui/Section";
-import { AUDIOS, SITE_URL } from "@/lib/config";
+import { AUDIOS, IMAGES, SITE_URL } from "@/lib/config";
 import { existeEmPublic } from "@/lib/imagens";
 
-// A página e a voz são de verdade: a história do Marcelo, como saiu no livro dele (o primeiro e o último
-// parágrafos; o do meio fica de fora para o celular não cobrir o fecho), e trechos da gravação original.
+// A página e a voz são de verdade: a história do pai do fundador, Marcelo, como ele contou, e trechos da
+// gravação original. A folha mostra o que couber e para numa linha inteira, como num livro.
 const PARAGRAFOS = [
   "Cheguei em Belo Horizonte no início de janeiro de 1980. O objetivo naquele ano era fazer o terceiro ano científico no Colégio Pitágoras, na Rua Timbiras. Graças a Deus, conseguimos uma vaga na pensão da dona Célia, uma pensão grande, também na Rua Timbiras, a poucos quarteirões do colégio.",
+  "Comecei a frequentar a Igreja Assembleia de Deus, na Rua São Paulo, esquina com a Rua Timbiras. Ela está lá até hoje. Foi um ano maravilhoso da minha vida, de muito desafio: conhecer a região central da cidade, a nova igreja, os novos membros, os novos colegas de turma.",
+  "Fiquei na turma 23J do terceiro ano, no Pitágoras. Todos os meus colegas estavam passando pela mesma experiência. Eram do interior e tinham vindo para Belo Horizonte fazer o terceiro ano científico e se preparar para o vestibular no final do ano.",
   "Até hoje tenho amigos daquela turma. Foi um ano muito abençoado e muito proveitoso, graças a Deus.",
 ];
 
@@ -43,9 +45,9 @@ export function AVoz() {
         </p>
         {/* Prova real: a página e a voz não são ilustração. Só aqui a história leva nome. */}
         <p className="text-pequeno mt-5 max-w-[44ch]">
-          Esta página é de verdade: a história e a voz são do Marcelo, que
-          chegou a Belo Horizonte em 1980. Aponte a câmera para o QR code, ou
-          toque no celular, para ouvir.
+          Esta página é de verdade: a história e a voz são do meu pai, Marcelo,
+          que chegou a Belo Horizonte em 1980. Aponte a câmera para o QR code,
+          ou toque no celular, para ouvir.
         </p>
       </div>
 
@@ -75,6 +77,16 @@ export function AVoz() {
 
         <div className="relative w-[152%] -translate-x-[34%] md:w-full md:translate-x-0">
           <OpenBookSpread
+            foto={
+              existeEmPublic(IMAGES.colegioPitagoras)
+                ? {
+                    src: IMAGES.colegioPitagoras,
+                    alt: "Foto antiga em sépia do Colégio Pitágoras: um prédio comprido de três andares, com telhado de telhas, numa encosta de Belo Horizonte",
+                    proporcao: "3 / 2",
+                    legenda: "O Colégio Pitágoras, em Belo Horizonte.",
+                  }
+                : undefined
+            }
             pergunta="“Cheguei em Belo Horizonte em 1980. Era início de janeiro.”"
             numeral="I"
             titulo={TITULO}
@@ -83,12 +95,13 @@ export function AVoz() {
             pagina={9}
             qr={<QrCode url={new URL(audio.src, SITE_URL).toString()} />}
           />
-          {/* Em primeiro plano, sobre o canto inferior direito do livro */}
+          {/* Em primeiro plano. No celular, abaixo da folha direita; do tablet em diante, sobre a folha da
+              foto, para não cobrir o texto da história */}
           <PhoneAudioPlayer
             titulo="Belo Horizonte, 1980"
             duracao={audio.duracao}
             src={src}
-            className="absolute top-[calc(100%-40px)] right-[2%] w-[clamp(118px,18%,140px)] md:top-[calc(100%-110px)] xl:top-[calc(100%-150px)]"
+            className="absolute top-[calc(100%-40px)] right-[2%] w-[clamp(118px,18%,140px)] md:top-[calc(100%-120px)] md:right-auto md:left-[31%] xl:top-[calc(100%-150px)]"
           />
         </div>
       </div>
