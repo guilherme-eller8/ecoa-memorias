@@ -7,9 +7,8 @@ import {
   PAGINAS_LIVRO,
   PAPEL_LIVRO,
   PARCELAS_MAX,
+  PRAZO_DEVOLUCAO_DIAS,
   PRAZO_PARA_CONTAR,
-  PRECO_DEPOIS,
-  PRECO_DEPOIS_A_PARTIR,
   PRECO_LIVRO,
 } from "@/lib/config";
 import { FormInteresse } from "./FormInteresse";
@@ -17,7 +16,7 @@ import { FormInteresse } from "./FormInteresse";
 const ordem = (n: number) => ({ "--ordem": n }) as CSSProperties;
 
 // A garantia é o item que tira o risco da decisão: pesa um pouco mais que os outros
-const GARANTIA = "Sete dias para desistir, com devolução integral.";
+const GARANTIA = `Até ${PRAZO_DEVOLUCAO_DIAS} dias para desistir, com devolução integral, se o livro ainda não foi impresso.`;
 
 // Tudo o que o preço cobre, em três tempos: o começo, o que acontece durante o prazo e o que fica com a
 // família no fim. A ordem do tempo responde "por quanto tempo vale".
@@ -51,7 +50,7 @@ const TEMPOS: { titulo: string; itens: string[] }[] = [
 
 /**
  * O colofão da edição e o formulário, numa tela só no desktop. Na folha (8 colunas), o preço de Natal em
- * parcelas, com o preço de janeiro (também em parcelas) e a divisão entre irmãos ao lado; embaixo, o que o
+ * parcelas, com o desconto de Natal e a divisão entre irmãos ao lado; embaixo, o que o
  * valor cobre em três tempos. O formulário fica nas 4 colunas restantes.
  */
 export function Interesse() {
@@ -78,20 +77,10 @@ export function Interesse() {
             </p>
           </div>
           <div className="max-w-[44ch] lg:max-w-[30ch] lg:pb-1.5">
-            {/* O desconto de Natal contra o preço que vale de verdade em janeiro: sem "de/por" e sem riscado */}
-            <p className="text-destaque font-medium">Preço de Natal</p>
-            <p className="text-pequeno mt-1.5">
-              A partir de {PRECO_DEPOIS_A_PARTIR}, o livro passa a custar{" "}
-              <span className="whitespace-nowrap">
-                {PARCELAS_MAX}x de {formatarParcela(PRECO_DEPOIS)}
-              </span>{" "}
-              <span className="whitespace-nowrap">
-                ({formatarPreco(PRECO_DEPOIS)})
-              </span>
-              .
-            </p>
+            {/* O desconto de Natal, sem preço de antes nem promessa de preço depois */}
+            <p className="text-destaque font-medium">Desconto de Natal</p>
             {/* Presente de irmãos: a parcela dividida, sem desconto e sem preço riscado */}
-            <p className="text-pequeno text-tinta-2 mt-2">
+            <p className="text-pequeno text-tinta-2 mt-1.5">
               Entre três irmãos, fica em cerca de{" "}
               <span className="whitespace-nowrap">
                 {formatarPreco(Math.round(PRECO_LIVRO / PARCELAS_MAX / 3))} por
