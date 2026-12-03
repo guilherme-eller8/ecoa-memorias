@@ -16,6 +16,7 @@ import {
   PARCELAS_MAX,
   PERGUNTAS_DE_NATAL,
   porExtenso,
+  PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
   RESPONSAVEL,
   TERMOS_VERSAO,
@@ -92,8 +93,8 @@ export default function Termos() {
           continuamos quando a pessoa disser que topa. A partir daí, vocês têm
           até {PRAZO_PARA_CONTAR} para contar as histórias: as perguntas seguem
           no ritmo de quem conta, e ela responde por áudio quando puder. A
-          família decide quando fechar o livro e mandar para a impressão, dentro
-          desse prazo. Não há renovação automática.
+          família decide quando fechar o livro e mandar para a impressão. Não há
+          renovação automática.
         </p>
       </Bloco>
 
@@ -175,6 +176,26 @@ export default function Termos() {
           entrega, com tempo para a revisão da prova e a impressão. Entregamos
           em todo o Brasil. Se a transportadora atrasar, acompanhamos até a
           entrega e mantemos você informado.
+        </p>
+      </Bloco>
+
+      <Bloco titulo="Depois do prazo para contar">
+        <p>
+          Quando o prazo de {PRAZO_PARA_CONTAR} acaba, as perguntas param, e não
+          dá mais para gravar nem editar histórias. A versão digital do livro e
+          os áudios originais continuam com vocês.
+        </p>
+        <p>
+          A impressão do livro está incluída no preço se a família fechar o
+          livro em até {PRAZO_IMPRESSAO_INCLUSA}, contados do mesmo dia em que
+          começa o prazo para contar. Depois disso, a impressão continua
+          garantida, mas o valor dela pode ser reajustado no mesmo tanto que a
+          gráfica reajustar o preço dela. Mostramos a conta antes de cobrar.
+        </p>
+        <p>
+          Se quiserem voltar a contar histórias depois do prazo, dá para reabrir
+          o livro. O valor da reabertura é combinado com vocês antes, pelo
+          WhatsApp.
         </p>
       </Bloco>
 

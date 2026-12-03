@@ -13,12 +13,14 @@ import {
   formatarData,
   formatarPreco,
   PARCELAS_MAX,
+  PRAZO_IMPRESSAO_INCLUSA,
+  PRAZO_PARA_CONTAR,
 } from "@/lib/config";
 import s from "./Fichas.module.css";
 
 type Ficha = { aba: string; pergunta: string; resposta: string };
 
-// As objeções mais fortes primeiro: pagamento, desistência e tempo.
+// As objeções mais fortes primeiro: pagamento, desistência, o que vem depois do prazo e tempo.
 const FICHAS: Ficha[] = [
   {
     aba: "Pagamento",
@@ -29,6 +31,11 @@ const FICHAS: Ficha[] = [
     aba: "Desistência",
     pergunta: "E se a pessoa não quiser participar, ou parar no meio?",
     resposta: `Se não quiser participar, você não paga nada. Se parar no meio, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos ${formatarPreco(DEVOLUCAO_SEM_IMPRESSAO)}.`,
+  },
+  {
+    aba: "Depois do prazo",
+    pergunta: `O que acontece depois de ${PRAZO_PARA_CONTAR}?`,
+    resposta: `As perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até ${PRAZO_IMPRESSAO_INCLUSA}. Depois disso, ela continua garantida, com o valor reajustado no mesmo tanto que a gráfica reajustar. Se quiserem voltar a contar, dá para reabrir o livro, com um valor combinado antes.`,
   },
   {
     aba: "Tempo",

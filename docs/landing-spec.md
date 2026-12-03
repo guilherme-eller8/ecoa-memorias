@@ -177,16 +177,12 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - A garantia, no fim da folha (3/11): "O começo é por nossa conta. Você só paga se gostar da primeira página. Se não gostar, ela fica com vocês."
 
 
-**Colofão (24/11, versão atual).** No desktop, a folha ocupa 8 colunas e o formulário 4, sem sticky: tudo cabe numa tela de 1440×900. Na folha, o preço em cima ("12x de R$ 38,92" e "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."); embaixo, duas colunas:
-- Esquerda: "Este é o preço da primeira edição. A partir de janeiro, o livro passa a custar R$ 697." · "Entre três irmãos, fica em cerca de R$ 156 para cada um." (pequeno) · a garantia "O começo é por nossa conta…".
-- Direita, em tamanho pequeno: "Neste valor, vocês recebem:"
-  - "O cartão para entregar na ceia e a primeira página no dia 26, em PDF."
-  - "Até um ano para contar as histórias, no ritmo de quem conta."
-  - "Cada história editada por uma pessoa, sem perder o jeito de falar."
-  - "Um grupo só da família, onde cada história chega no mesmo dia."
-  - "As mensagens secretas da família, cada uma numa página, com QR code."
-  - "O livro de capa dura A5 vertical, com 80 páginas coloridas em papel couché fosco: de 10 a 20 histórias, com fotos e um QR code que toca a voz."
-  - "Os áudios originais, para a família guardar."
+**Colofão (03/12, versão atual).** No desktop, a folha ocupa 8 colunas e o formulário 4, sem sticky: tudo cabe numa tela de 1440×900. Na folha:
+- Em cima, o preço ("12x de R$ 38,92" e "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."). Ao lado (desktop) ou logo abaixo (tablet e celular), em tamanho pequeno e `--tinta-2`: "Este é o preço da primeira edição. A partir de janeiro, o livro passa a custar R$ 697." · "Entre três irmãos, fica em cerca de R$ 156 para cada um."
+- Embaixo, o que o valor cobre em três tempos (três colunas no desktop, empilhados no resto), cada um com título no tamanho de destaque. A ordem do tempo responde "por quanto tempo vale":
+  - **"Antes de pagar"**: "O cartão para entregar na ceia e a primeira página no dia 26, em PDF." · "Você só paga se gostar dela. Se não gostar, ela fica com vocês." (a garantia, em peso 500)
+  - **"Por até um ano"** (`PRAZO_PARA_CONTAR`): "As perguntas no WhatsApp, no ritmo de quem conta." · "Cada história editada por uma pessoa, sem perder o jeito de falar." · "Um grupo só da família, onde cada história chega no mesmo dia." · "As mensagens secretas da família, cada uma numa página, com QR code." · "Vocês decidem quando fechar o livro."
+  - **"No fim"**: "O livro de capa dura A5 vertical, com 80 páginas coloridas em papel couché fosco: de 10 a 20 histórias, com fotos e um QR code que toca a voz." · "A versão digital do livro e os áudios originais ficam com vocês."
 
 À direita, o formulário:
 - Título (2/11): "Vamos conversar"
@@ -204,12 +200,13 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - H2: "Perguntas frequentes"
 - Lista simples, duas colunas no desktop: a pergunta é um botão com uma seta pequena; a aberta sobe um degrau de tom (papel). Uma aberta por vez; a primeira aberta ao carregar. Sem linhas, sem cores de capa. (A coluna "Aba" abaixo é só a chave interna.)
 
-Ordem: as objeções mais fortes primeiro (pagamento, desistência, tempo).
+Ordem: as objeções mais fortes primeiro (pagamento, desistência, depois do prazo, tempo).
 
 | Aba | Pergunta | Resposta |
 |---|---|---|
 | Pagamento | Quando e como eu pago? | O começo é por nossa conta. No dia 26 de dezembro, você recebe a primeira página do livro. Se gostar, paga de uma vez, no Pix ou no cartão em até 12x sem juros, e o livro continua. Se não gostar, não paga nada, e a página fica com vocês. Depois de pagar, ainda tem 7 dias para desistir, com devolução integral. |
 | Desistência | E se a pessoa não quiser participar, ou parar no meio? | Se não quiser participar, você não paga nada. Se parar no meio, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos R$ 149 (`DEVOLUCAO_SEM_IMPRESSAO`). |
+| Depois do prazo (3/12) | O que acontece depois de um ano? (`PRAZO_PARA_CONTAR`) | As perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até um ano e três meses (`PRAZO_IMPRESSAO_INCLUSA`). Depois disso, ela continua garantida, com o valor reajustado no mesmo tanto que a gráfica reajustar. Se quiserem voltar a contar, dá para reabrir o livro, com um valor combinado antes. |
 | Tempo | Quanto tempo leva por dia? | Alguns minutos. Cada áudio costuma ter entre 2 e 5 minutos, e dá para responder quando quiser. |
 | WhatsApp | Quem conta as histórias precisa saber mexer no celular? | Se manda áudio no WhatsApp, já sabe tudo o que precisa. Se preferir, também é possível gravar por uma ligação. |
 | O presente | Como a pessoa fica sabendo do presente? | Quem dá a notícia é você, do seu jeito. Para a ceia, mandamos um cartão em PDF com o nome de quem vai contar, para você imprimir ou mostrar na mesa (`scripts/cartao-ceia.mjs`). Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa. |
