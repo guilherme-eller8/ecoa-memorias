@@ -12,6 +12,7 @@ import {
   formatarPreco,
   PAGINAS_LIVRO,
   PARCELAS_MAX,
+  PRAZO_DEVOLUCAO_DIAS,
   PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
 } from "@/lib/config";
@@ -24,12 +25,12 @@ const FICHAS: Ficha[] = [
   {
     aba: "Pagamento",
     pergunta: "Quando e como eu pago?",
-    resposta: `Você paga para começar, de uma vez: no Pix, ou no cartão em até ${PARCELAS_MAX}x sem juros. Depois de pagar, ainda tem 7 dias para desistir, com devolução integral. A partir do pagamento, vocês têm até ${PRAZO_PARA_CONTAR} para contar as histórias.`,
+    resposta: `Você paga para começar, de uma vez: no Pix, ou no cartão em até ${PARCELAS_MAX}x sem juros. Depois de pagar, tem até ${PRAZO_DEVOLUCAO_DIAS} dias para desistir, por qualquer motivo, com devolução integral, se o livro ainda não foi para a impressão. A partir do pagamento, vocês têm até ${PRAZO_PARA_CONTAR} para contar as histórias.`,
   },
   {
     aba: "Desistência",
     pergunta: "E se a pessoa não quiser participar, ou parar no meio?",
-    resposta: `Se não quiser participar, devolvemos o valor inteiro, desde que nenhuma história tenha sido gravada. Se parar no meio, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos ${formatarPreco(DEVOLUCAO_SEM_IMPRESSAO)}.`,
+    resposta: `Se ela não quiser participar, vocês podem desistir em até ${PRAZO_DEVOLUCAO_DIAS} dias do pagamento, com devolução integral. Se parar no meio depois disso, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos ${formatarPreco(DEVOLUCAO_SEM_IMPRESSAO)}.`,
   },
   {
     aba: "Depois do prazo",

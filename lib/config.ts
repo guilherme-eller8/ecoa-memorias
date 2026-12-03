@@ -4,12 +4,11 @@ export const EDICAO = "natal-2026";
 export const LIVROS_NA_EDICAO = 10;
 // O texto de todo botão de interesse (hero, formulário, fecho): diz o próximo passo
 export const CTA_TEXTO = "Quero começar";
-// Preço de Natal: o desconto vale até o fim do ano. Pago antes de começar (não há etapa grátis).
+// Preço com desconto de Natal. Pago antes de começar (não há etapa grátis). A página não promete preço
+// para depois do Natal: só diz que este tem desconto de Natal.
 export const PRECO_LIVRO = 467; // exibir em parcelas: "12x de R$ 38,92"; o total vem menor
-// O preço a partir de janeiro. Tem que ser o preço cobrado de verdade: anunciar um preço futuro que não
-// acontece é propaganda enganosa. Nunca como "de R$ 799 por R$ 467" nem riscado: 799 ainda não foi cobrado.
-export const PRECO_DEPOIS = 799; // exibir em parcelas: "12x de R$ 66,58"
-export const PRECO_DEPOIS_A_PARTIR = "janeiro";
+// Devolução integral por qualquer motivo, contada do pagamento, desde que o livro não tenha ido para a impressão
+export const PRAZO_DEVOLUCAO_DIAS = 30;
 // Devolvido quando quem conta para no meio e a família prefere o livro em PDF, sem impressão
 export const DEVOLUCAO_SEM_IMPRESSAO = 149;
 export const PARCELAS_MAX = 12;

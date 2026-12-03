@@ -13,10 +13,9 @@ import {
   MARCA,
   PAGINAS_LIVRO,
   PARCELAS_MAX,
+  PRAZO_DEVOLUCAO_DIAS,
   PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
-  PRECO_DEPOIS,
-  PRECO_DEPOIS_A_PARTIR,
   RESPONSAVEL,
   TERMOS_VERSAO,
   WHATSAPP_PRONTO,
@@ -101,30 +100,30 @@ export default function Termos() {
           o livro: passamos o contato, e a {MARCA} não cobra nada por isso.
         </p>
         <p>
-          O pagamento é feito de uma vez, antes do começo. Este é o preço de
-          Natal, para quem pagar até o fim de dezembro. A partir de{" "}
-          {PRECO_DEPOIS_A_PARTIR}, o livro passa a custar{" "}
-          {formatarPreco(PRECO_DEPOIS)}.
+          O pagamento é feito de uma vez, antes do começo. Este valor já tem o
+          desconto de Natal.
         </p>
       </Bloco>
 
-      <Bloco titulo="Arrependimento">
+      <Bloco titulo="Desistência e devolução">
         <p>
-          Depois de pagar, você tem 7 dias para desistir, por qualquer motivo,
-          com devolução integral, como prevê o artigo 49 do Código de Defesa do
-          Consumidor.
+          Depois de pagar, você tem até {PRAZO_DEVOLUCAO_DIAS} dias, contados do
+          pagamento, para desistir por qualquer motivo, com devolução integral,
+          desde que o livro ainda não tenha sido mandado para a impressão. O
+          prazo é maior que os 7 dias previstos no artigo 49 do Código de Defesa
+          do Consumidor.
         </p>
       </Bloco>
 
       <Bloco titulo="Quando quem conta não participa ou para no meio">
         <p>
-          Se a pessoa não quiser participar, devolvemos o valor pago inteiro,
-          desde que nenhuma história tenha sido gravada.
+          Se a pessoa não quiser participar, vale a devolução integral em até{" "}
+          {PRAZO_DEVOLUCAO_DIAS} dias do pagamento, descrita acima.
         </p>
         <p>
-          Se ela parar no meio, o livro sai com as histórias já gravadas. Se a
-          família preferir não imprimir, entregamos o livro em PDF, com os
-          áudios e os QR codes, e devolvemos{" "}
+          Se ela parar no meio depois desse prazo, o livro sai com as histórias
+          já gravadas. Se a família preferir não imprimir, entregamos o livro em
+          PDF, com os áudios e os QR codes, e devolvemos{" "}
           {formatarPreco(DEVOLUCAO_SEM_IMPRESSAO)}.
         </p>
       </Bloco>

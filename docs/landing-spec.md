@@ -174,14 +174,14 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - Logo abaixo, em tamanho pequeno (22/11): "Entre três irmãos, fica em cerca de R$ 156 para cada um." (`PRECO_LIVRO` / 3, arredondado)
 - (2/11) Sem linha de exemplares extras: quem pedir recebe o contato da gráfica e encomenda direto, sem cobrança da Ecoa.
 - (24/11) Sem escassez e sem prazo: "Só 10 vagas nesta edição…" e "São poucas porque…" saíram a pedido do fundador.
-- (03/12) A garantia da primeira página grátis saiu: o pagamento vem antes de tudo. A garantia agora é o arrependimento de 7 dias.
+- (03/12) A garantia da primeira página grátis saiu: o pagamento vem antes de tudo. A garantia agora é a devolução integral em até 30 dias do pagamento, se o livro ainda não foi impresso (`PRAZO_DEVOLUCAO_DIAS`).
 
 
 **Colofão (03/12, versão atual: preço de Natal).** No desktop, a folha ocupa 8 colunas e o formulário 4, sem sticky: tudo cabe numa tela de 1440×900. Na folha:
-- Em cima, o preço em parcelas ("12x de R$ 38,92" e "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."). Ao lado (desktop) ou logo abaixo: "Preço de Natal" (destaque, peso 500) · "A partir de janeiro, o livro passa a custar 12x de R$ 66,58 (R$ 799)." (pequeno, `PRECO_DEPOIS`) · "Entre três irmãos, fica em cerca de R$ 13 por mês para cada um." (pequeno, `--tinta-2`).
-- O desconto aparece só como preço de Natal contra o preço real de janeiro: nunca "de R$ 799 por R$ 467" nem riscado, porque R$ 799 ainda não foi cobrado.
+- Em cima, o preço em parcelas ("12x de R$ 38,92" e "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."). Ao lado (desktop) ou logo abaixo: "Desconto de Natal" (destaque, peso 500) · "Entre três irmãos, fica em cerca de R$ 13 por mês para cada um." (pequeno, `--tinta-2`).
+- (03/12) Sem preço de antes nem de depois: a página só diz que o valor tem desconto de Natal. Nada de riscado nem "de R$ X por R$ Y".
 - Embaixo, o que o valor cobre em três tempos (três colunas no desktop, empilhados no resto), cada um com título no tamanho de destaque:
-  - **"No começo"**: "Vocês escolhem as perguntas, ou usam as nossas." · "Um cartão em PDF para dar a notícia e as boas-vindas a quem conta." · "Sete dias para desistir, com devolução integral." (a garantia, em peso 500)
+  - **"No começo"**: "Vocês escolhem as perguntas, ou usam as nossas." · "Um cartão em PDF para dar a notícia e as boas-vindas a quem conta." · "Até 30 dias para desistir, com devolução integral, se o livro ainda não foi impresso." (a garantia, em peso 500)
   - **"Por até um ano"** (`PRAZO_PARA_CONTAR`): "As perguntas no WhatsApp, no ritmo de quem conta." · "Cada história editada por uma pessoa, sem perder o jeito de falar." · "Um grupo só da família, onde cada história chega no mesmo dia." · "As mensagens secretas da família, cada uma numa página, com QR code." · "Vocês decidem quando fechar o livro."
   - **"No fim"**: "O livro de capa dura A5 vertical, com até 80 páginas coloridas em papel couché fosco: de 10 a 20 histórias, com fotos e um QR code que toca a voz." · "A versão digital do livro e os áudios originais ficam com vocês."
 
@@ -205,8 +205,8 @@ Ordem: as objeções mais fortes primeiro (pagamento, desistência, depois do pr
 
 | Aba | Pergunta | Resposta |
 |---|---|---|
-| Pagamento | Quando e como eu pago? | Você paga para começar, de uma vez: no Pix, ou no cartão em até 12x sem juros. Depois de pagar, ainda tem 7 dias para desistir, com devolução integral. A partir do pagamento, vocês têm até um ano para contar as histórias. |
-| Desistência | E se a pessoa não quiser participar, ou parar no meio? | Se não quiser participar, devolvemos o valor inteiro, desde que nenhuma história tenha sido gravada. Se parar no meio, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos R$ 149 (`DEVOLUCAO_SEM_IMPRESSAO`). |
+| Pagamento | Quando e como eu pago? | Você paga para começar, de uma vez: no Pix, ou no cartão em até 12x sem juros. Depois de pagar, tem até 30 dias para desistir, por qualquer motivo, com devolução integral, se o livro ainda não foi para a impressão. A partir do pagamento, vocês têm até um ano para contar as histórias. |
+| Desistência | E se a pessoa não quiser participar, ou parar no meio? | Se ela não quiser participar, vocês podem desistir em até 30 dias do pagamento, com devolução integral. Se parar no meio depois disso, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos R$ 149 (`DEVOLUCAO_SEM_IMPRESSAO`). |
 | Depois do prazo (3/12) | O que acontece depois de um ano? (`PRAZO_PARA_CONTAR`) | Um ano depois do pagamento, as perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até um ano e três meses (`PRAZO_IMPRESSAO_INCLUSA`) depois do pagamento. Depois disso, ainda dá para imprimir: vocês pagam só a diferença do novo orçamento da gráfica. Se quiserem voltar a contar, dá para reabrir o livro por mais um ano, pelo preço em vigor na época. |
 | Tempo | Quanto tempo leva por dia? | Alguns minutos. Cada áudio costuma ter entre 2 e 5 minutos, e dá para responder quando quiser. |
 | WhatsApp | Quem conta as histórias precisa saber mexer no celular? | Se manda áudio no WhatsApp, já sabe tudo o que precisa. Se preferir, também é possível gravar por uma ligação. |

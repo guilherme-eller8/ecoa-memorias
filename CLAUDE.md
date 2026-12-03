@@ -14,8 +14,8 @@ A Ecoa Memórias produz livros de memórias de capa dura a partir de histórias 
 
 Edição de Natal 2026:
 - 10 livros. Inscrições abertas enquanto houver vaga.
-- Tudo começa no pagamento (03/12): não há etapa grátis nem primeira página de teste. Depois de pagar, a família escolhe as perguntas e a Ecoa dá as boas-vindas a quem conta; só começa quando a pessoa topa. 7 dias de arrependimento com devolução integral; se quem conta recusar antes de gravar qualquer história, devolução integral.
-- Preço de Natal: R$ 467 até o fim de dezembro; a partir de janeiro, R$ 799 (`PRECO_DEPOIS`). Na página, sempre em parcelas (12x) e nunca como "de R$ 799 por R$ 467" nem riscado.
+- Tudo começa no pagamento (03/12): não há etapa grátis nem primeira página de teste. Depois de pagar, a família escolhe as perguntas e a Ecoa dá as boas-vindas a quem conta; só começa quando a pessoa topa. Devolução integral por qualquer motivo (inclusive quem conta não querer) em até 30 dias do pagamento, se o livro ainda não foi para a impressão.
+- R$ 467 com desconto de Natal. Na página, sempre em parcelas (12x); sem preço de antes, sem riscado e sem prometer preço para depois do Natal.
 - Se seguir: até 1 ano, contado do pagamento, para contar as histórias, no ritmo de quem conta; a família decide quando fechar e imprimir. Sem renovação automática.
 - Depois do prazo: não se grava nem edita mais; a versão digital e os áudios ficam com a família. A impressão está no preço se o livro fechar em até 1 ano e 3 meses depois do pagamento; depois, novo orçamento da gráfica e a família paga só a diferença. Reabrir = novo período de 1 ano, pelo preço em vigor na época (sem garantia do preço atual).
 - Os R$ 467 cobrem o livro de até 80 páginas; páginas a mais são orçadas com a gráfica e somadas na impressão.
@@ -54,9 +54,8 @@ MARCA = "Ecoa Memórias"
 EDICAO = "natal-2026"
 LIVROS_NA_EDICAO = 10
 CTA_TEXTO = "Quero começar"        // texto de todo botão de interesse
-PRECO_LIVRO = 467                  // preço de Natal; exibir em parcelas: "12x de R$ 38,92"
-PRECO_DEPOIS = 799                 // preço real a partir de janeiro; só no colofão, em parcelas
-PRECO_DEPOIS_A_PARTIR = "janeiro"
+PRECO_LIVRO = 467                  // com desconto de Natal; exibir em parcelas: "12x de R$ 38,92"
+PRAZO_DEVOLUCAO_DIAS = 30          // devolução integral, contada do pagamento, se o livro não foi impresso
 DEVOLUCAO_SEM_IMPRESSAO = 149      // quem conta parou e a família preferiu o PDF
 PARCELAS_MAX = 12
 FORMATO_LIVRO = "14,8 × 21 cm"     // A5 vertical; os desenhos de livro tiram a proporção daqui
@@ -141,7 +140,7 @@ Leia a tabela "House rules" em `.claude/skills/design-taste-frontend/SKILL.md`. 
 
 ### As desta marca (texto; o lint não pega em português)
 - Emojis só dentro das simulações de WhatsApp, com moderação.
-- Contador regressivo, barra de urgência, "ÚLTIMAS VAGAS", pop-up, barra fixa de CTA no mobile, preço riscado, "de R$ X por R$ Y" com um preço anterior que nunca foi cobrado, selos de "100% seguro", setas apontando para botões. O preço de depois (`PRECO_DEPOIS`) só aparece se for o preço que vai ser cobrado de verdade.
+- Contador regressivo, barra de urgência, "ÚLTIMAS VAGAS", pop-up, barra fixa de CTA no mobile, preço riscado, "de R$ X por R$ Y" com um preço anterior que nunca foi cobrado, selos de "100% seguro", setas apontando para botões.
 - Palavras: "transforme", "eternize", "inesquecível", "momentos únicos", "descubra", "revolucione", "incrível", "mágico", "jornada", "experiência".
 - "Não é só X, é Y"; trios rítmicos em todo parágrafo; mais de 3 travessões na página.
 - Depoimentos, números de clientes, avaliações, selos ou logos de imprensa inventados.
@@ -149,7 +148,7 @@ Leia a tabela "House rules" em `.claude/skills/design-taste-frontend/SKILL.md`. 
 
 ### Obrigatório
 - Tipografia grande como protagonista, conteúdo completo em cada seção.
-- Sem escassez na página (decisão do fundador, 24/11): as vagas saíram do colofão e do hero; as 10 vagas continuam só nos Termos. O único prazo na página é o do preço de Natal (03/12), dito como "a partir de janeiro", sem contador.
+- Sem escassez na página (decisão do fundador, 24/11): as vagas saíram do colofão e do hero; as 10 vagas continuam só nos Termos. O desconto de Natal (03/12) aparece sem data-limite e sem contador.
 - Parecer o site de uma pequena editora cuidadosa, não uma página de vendas.
 
 ## Copy
