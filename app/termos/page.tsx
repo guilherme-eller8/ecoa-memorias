@@ -5,9 +5,7 @@ import {
   CIDADE,
   CNPJ,
   CNPJ_PRONTO,
-  DATA_PRIMEIRA_PAGINA,
   DEVOLUCAO_SEM_IMPRESSAO,
-  formatarData,
   formatarDataComAno,
   formatarParcela,
   formatarPreco,
@@ -15,10 +13,10 @@ import {
   MARCA,
   PAGINAS_LIVRO,
   PARCELAS_MAX,
-  PERGUNTAS_DE_NATAL,
-  porExtenso,
   PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
+  PRECO_DEPOIS,
+  PRECO_DEPOIS_A_PARTIR,
   RESPONSAVEL,
   TERMOS_VERSAO,
   WHATSAPP_PRONTO,
@@ -33,8 +31,6 @@ export const metadata: Metadata = {
 
 // Termos do site e da contratação. Texto próprio; preço, datas e valores saem de lib/config.ts.
 export default function Termos() {
-  const primeiraPagina = formatarData(DATA_PRIMEIRA_PAGINA);
-  const perguntas = porExtenso(PERGUNTAS_DE_NATAL);
   return (
     <DocumentoLegal
       titulo="Termos de Uso"
@@ -72,8 +68,7 @@ export default function Termos() {
         <p>
           O formulário do site só pede o seu nome e o seu WhatsApp para que a
           gente fale com você. Ele não cria pedido, não gera cobrança e não
-          reserva vaga. A vaga é confirmada quando combinamos o começo pelo
-          WhatsApp.
+          reserva vaga. A vaga é confirmada quando o pagamento é confirmado.
         </p>
         <p>
           Cada edição tem {LIVROS_NA_EDICAO} vagas. Quando acabam, a edição
@@ -83,19 +78,15 @@ export default function Termos() {
 
       <Bloco titulo="Como funciona">
         <p>
-          O começo é na ceia de Natal. Antes dela, você recebe {perguntas}{" "}
-          perguntas no WhatsApp. Na ceia, alguém da família faz as perguntas e
-          grava as respostas no celular, ou quem conta responde por áudio no
-          WhatsApp. No dia {primeiraPagina}, mandamos para você a primeira
-          página do livro, em PDF, editada e com o QR code que toca a voz.
+          O pagamento vem antes de tudo. Depois dele, vocês escolhem as
+          perguntas, ou usam as nossas, e mandamos as boas-vindas a quem conta.
+          Só começamos quando a pessoa disser que topa.
         </p>
         <p>
-          Se vocês decidirem seguir, mandamos as boas-vindas a quem conta e só
-          continuamos quando a pessoa disser que topa. Vocês têm até{" "}
-          {PRAZO_PARA_CONTAR}, contado do pagamento, para contar as histórias:
-          as perguntas seguem no ritmo de quem conta, e ela responde por áudio
-          quando puder. A família decide quando fechar o livro e mandar para a
-          impressão. Não há renovação automática.
+          Vocês têm até {PRAZO_PARA_CONTAR}, contado do pagamento, para contar
+          as histórias: as perguntas seguem no ritmo de quem conta, e ela
+          responde por áudio quando puder. A família decide quando fechar o
+          livro e mandar para a impressão. Não há renovação automática.
         </p>
       </Bloco>
 
@@ -110,9 +101,10 @@ export default function Termos() {
           o livro: passamos o contato, e a {MARCA} não cobra nada por isso.
         </p>
         <p>
-          O começo é por nossa conta. Você só paga depois de receber a primeira
-          página, e só se quiser seguir. Se não quiser, nada é cobrado, o
-          processo para ali e a primeira página fica com vocês.
+          O pagamento é feito de uma vez, antes do começo. Este é o preço de
+          Natal, para quem pagar até o fim de dezembro. A partir de{" "}
+          {PRECO_DEPOIS_A_PARTIR}, o livro passa a custar{" "}
+          {formatarPreco(PRECO_DEPOIS)}.
         </p>
       </Bloco>
 
@@ -125,7 +117,10 @@ export default function Termos() {
       </Bloco>
 
       <Bloco titulo="Quando quem conta não participa ou para no meio">
-        <p>Se a pessoa não quiser participar, você não paga nada.</p>
+        <p>
+          Se a pessoa não quiser participar, devolvemos o valor pago inteiro,
+          desde que nenhuma história tenha sido gravada.
+        </p>
         <p>
           Se ela parar no meio, o livro sai com as histórias já gravadas. Se a
           família preferir não imprimir, entregamos o livro em PDF, com os
@@ -137,10 +132,10 @@ export default function Termos() {
       <Bloco titulo="O consentimento de quem conta">
         <p>
           Quem contrata não inscreve ninguém sem que a pessoa saiba que vai
-          gravar. Quem grava na ceia só nos envia a gravação com o conhecimento
-          de quem conta. O livro só segue depois que quem conta aceita
-          participar, e esse aceite fica registrado na conversa. Quem conta pode
-          parar quando quiser.
+          gravar. Quem grava uma história no celular só nos envia a gravação com
+          o conhecimento de quem conta. O livro só segue depois que quem conta
+          aceita participar, e esse aceite fica registrado na conversa. Quem
+          conta pode parar quando quiser.
         </p>
       </Bloco>
 
@@ -176,13 +171,11 @@ export default function Termos() {
 
       <Bloco titulo="Prazo e entrega">
         <p>
-          A primeira página chega no dia {primeiraPagina}. Se as respostas
-          chegarem depois da ceia, ela chega logo depois delas. Se vocês
-          decidirem seguir, têm até {PRAZO_PARA_CONTAR}, contado do pagamento,
-          para contar as histórias. Quando a família fechar o livro, combinamos
-          a data de entrega, com tempo para a revisão da prova e a impressão.
-          Entregamos em todo o Brasil. Se a transportadora atrasar, acompanhamos
-          até a entrega e mantemos você informado.
+          Vocês têm até {PRAZO_PARA_CONTAR}, contado do pagamento, para contar
+          as histórias. Quando a família fechar o livro, combinamos a data de
+          entrega, com tempo para a revisão da prova e a impressão. Entregamos
+          em todo o Brasil. Se a transportadora atrasar, acompanhamos até a
+          entrega e mantemos você informado.
         </p>
       </Bloco>
 

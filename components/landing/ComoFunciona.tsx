@@ -3,14 +3,7 @@ import { BookCover } from "@/components/ui/BookCover";
 import { PaginaSolta } from "@/components/ui/PaginaSolta";
 import { Section } from "@/components/ui/Section";
 import { WhatsAppChat } from "@/components/ui/WhatsAppChat";
-import {
-  DATA_PRIMEIRA_PAGINA,
-  formatarData,
-  IMAGES,
-  PERGUNTAS_DE_NATAL,
-  porExtenso,
-  PRAZO_PARA_CONTAR,
-} from "@/lib/config";
+import { IMAGES, PRAZO_PARA_CONTAR } from "@/lib/config";
 import { existeEmPublic } from "@/lib/imagens";
 import { Trilha } from "./Trilha";
 
@@ -30,19 +23,15 @@ type Momento = {
 const temFotoPagina = existeEmPublic(IMAGES.antigaCasamento);
 const temFotoLivro = existeEmPublic(IMAGES.antigaFazenda);
 
-const PRIMEIRA_PAGINA = formatarData(DATA_PRIMEIRA_PAGINA);
-const PERGUNTAS = porExtenso(PERGUNTAS_DE_NATAL);
-// "26 de dezembro" → "26": o título fala do dia, a trilha diz o mês
-const DIA_PRIMEIRA_PAGINA = PRIMEIRA_PAGINA.split(" ")[0];
-
-// Três passos, um embaixo de cada marca da trilha (no desktop, 3, 6 e 3 colunas): o caso gravado na mesa vira a primeira página,
-// e a primeira página vira o livro. As perguntas são ajuda opcional, não um passo.
+// Três passos depois do pagamento, um embaixo de cada marca da trilha (no desktop, 3, 6 e 3 colunas):
+// a pergunta chega a quem conta, o áudio vira página, e as páginas viram o livro.
 const MOMENTOS: Momento[] = [
   {
     colunas: "lg:col-span-3",
     largura: "max-w-[360px]",
-    titulo: "Na ceia, grave um caso.",
-    texto: `Peça para quem conta lembrar uma história e grave no celular. Se precisar, mandamos ${PERGUNTAS} perguntas para puxar a conversa. Depois, mande o áudio no nosso WhatsApp.`,
+    titulo: "A primeira pergunta chega.",
+    texto:
+      "Vocês escolhem as perguntas, ou usam as nossas. Damos as boas-vindas a quem conta e, quando a pessoa topa, as perguntas chegam pelo WhatsApp. Ela responde por áudio, quando puder.",
     respiro: "lg:h-10",
     visual: (
       <WhatsAppChat
@@ -50,14 +39,14 @@ const MOMENTOS: Momento[] = [
         titulo="Ecoa Memórias"
         subtitulo="online"
         mensagens={[
-          { tipo: "dia", dia: "24 de dezembro" },
-          { tipo: "audio", minha: true, duracao: "4:07", hora: "23:41" },
+          { tipo: "dia", dia: "Hoje" },
           {
             tipo: "texto",
-            minha: true,
-            texto: "gravei o vô contando como conheceu a vó",
-            hora: "23:42",
+            texto:
+              "Que bom que o senhor topou! Para começar: como o senhor conheceu a vó?",
+            hora: "09:00",
           },
+          { tipo: "audio", minha: true, duracao: "4:07", hora: "10:41" },
         ]}
       />
     ),
@@ -65,9 +54,9 @@ const MOMENTOS: Momento[] = [
   {
     colunas: "lg:col-span-6",
     largura: "max-w-[340px] md:max-w-[600px]",
-    titulo: `No dia ${DIA_PRIMEIRA_PAGINA}, vira a primeira página.`,
+    titulo: "Cada história vira uma página.",
     texto:
-      "O áudio volta editado por uma pessoa: a história inteira, com foto e o QR code que toca a voz. Chega em PDF no seu WhatsApp, por nossa conta.",
+      "O áudio chega no mesmo dia ao grupo da família. Depois, volta editado por uma pessoa: a história inteira, com foto e o QR code que toca a voz.",
     respiro: "lg:h-8",
     visual: (
       <PaginaSolta
@@ -94,8 +83,8 @@ const MOMENTOS: Momento[] = [
   {
     colunas: "lg:col-span-3",
     largura: "max-w-[360px]",
-    titulo: "Gostou? O livro continua.",
-    texto: `Vocês têm até ${PRAZO_PARA_CONTAR} para contar mais histórias, no ritmo de quem conta. Cada uma chega a um grupo só da família, e vocês decidem quando fechar o livro.`,
+    titulo: "Vocês fecham, o livro chega.",
+    texto: `Vocês têm até ${PRAZO_PARA_CONTAR}, contado do pagamento, para contar as histórias. Quando decidirem fechar, mandamos a prova, e o livro de capa dura chega em casa.`,
     respiro: "lg:h-[120px]",
     visual: (
       // No celular a capa sai: o topo da página já mostra uma
@@ -116,10 +105,10 @@ const ordem = (n: number) => ({ "--ordem": n }) as CSSProperties;
 
 export function ComoFunciona() {
   return (
-    <Section id="como-funciona" title="Começa na ceia de Natal." grid>
+    <Section id="como-funciona" title="Do primeiro áudio ao livro." grid>
       <Trilha
         marcas={MOMENTOS.map((m, i) => ({
-          rotulo: ["Na ceia", PRIMEIRA_PAGINA, "O livro"][i],
+          rotulo: ["Depois de pagar", "Ao longo do ano", "O livro"][i],
           colunas: m.colunas,
         }))}
       >

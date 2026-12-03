@@ -9,8 +9,6 @@ import {
 import { Section } from "@/components/ui/Section";
 import {
   DEVOLUCAO_SEM_IMPRESSAO,
-  DATA_PRIMEIRA_PAGINA,
-  formatarData,
   formatarPreco,
   PAGINAS_LIVRO,
   PARCELAS_MAX,
@@ -26,12 +24,12 @@ const FICHAS: Ficha[] = [
   {
     aba: "Pagamento",
     pergunta: "Quando e como eu pago?",
-    resposta: `O começo é por nossa conta. No dia ${formatarData(DATA_PRIMEIRA_PAGINA)}, você recebe a primeira página do livro. Se gostar, paga de uma vez, no Pix ou no cartão em até ${PARCELAS_MAX}x sem juros, e o livro continua. Se não gostar, não paga nada, e a página fica com vocês. Depois de pagar, ainda tem 7 dias para desistir, com devolução integral.`,
+    resposta: `Você paga para começar, de uma vez: no Pix, ou no cartão em até ${PARCELAS_MAX}x sem juros. Depois de pagar, ainda tem 7 dias para desistir, com devolução integral. A partir do pagamento, vocês têm até ${PRAZO_PARA_CONTAR} para contar as histórias.`,
   },
   {
     aba: "Desistência",
     pergunta: "E se a pessoa não quiser participar, ou parar no meio?",
-    resposta: `Se não quiser participar, você não paga nada. Se parar no meio, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos ${formatarPreco(DEVOLUCAO_SEM_IMPRESSAO)}.`,
+    resposta: `Se não quiser participar, devolvemos o valor inteiro, desde que nenhuma história tenha sido gravada. Se parar no meio, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos ${formatarPreco(DEVOLUCAO_SEM_IMPRESSAO)}.`,
   },
   {
     aba: "Depois do prazo",
@@ -54,7 +52,7 @@ const FICHAS: Ficha[] = [
     aba: "O presente",
     pergunta: "Como a pessoa fica sabendo do presente?",
     resposta:
-      "Quem dá a notícia é você, do seu jeito. Para a ceia, mandamos um cartão em PDF com o nome de quem vai contar, para você imprimir ou mostrar na mesa. Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa.",
+      "Quem dá a notícia é você, do seu jeito. Mandamos um cartão em PDF com o nome de quem vai contar, para você imprimir ou mostrar no dia. Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa.",
   },
   {
     aba: "Seu trabalho",

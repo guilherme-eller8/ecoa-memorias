@@ -2,7 +2,7 @@ import { BotaoInteresse } from "@/components/ui/BotaoInteresse";
 import { Container } from "@/components/ui/Container";
 import { LiveCover } from "@/components/ui/LiveCover";
 import { BalaoAudio } from "@/components/ui/WhatsAppChat";
-import { IMAGES } from "@/lib/config";
+import { IMAGES, PRAZO_PARA_CONTAR } from "@/lib/config";
 import { existeEmPublic } from "@/lib/imagens";
 import { TituloHero } from "./TituloHero";
 
@@ -10,11 +10,8 @@ import { TituloHero } from "./TituloHero";
 const FOTO_CAPA = IMAGES.antigaCasamento;
 
 export function Hero() {
-  // O preço fica para o colofão, perto do fim: aqui quando começa e o que é grátis
-  const fatos = [
-    "Começa na ceia de Natal",
-    "A primeira página é por nossa conta",
-  ];
+  // O preço fica para o colofão, perto do fim: aqui só como é e quanto tempo dura
+  const fatos = ["Tudo pelo WhatsApp", `Até ${PRAZO_PARA_CONTAR} para contar`];
 
   return (
     <section id="topo" aria-labelledby="hero-titulo">

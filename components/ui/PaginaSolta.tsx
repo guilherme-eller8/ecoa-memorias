@@ -14,7 +14,7 @@ type PaginaSoltaProps = {
 };
 
 /**
- * A primeira página do livro como chega no PDF: duas folhas A5 lado a lado, a foto numa e a história
+ * Uma página do livro como chega no PDF: duas folhas A5 lado a lado, a foto numa e a história
  * inteira na outra, com o QR que toca a voz. No celular, uma folha só, com a foto no alto: duas folhas
  * de 170px deixariam o texto ilegível.
  */
@@ -53,7 +53,7 @@ export function PaginaSolta({
       <div className={`${s.moldura} ${s.ladoTexto}`}>
         <article
           className={s.folha}
-          aria-label={`Primeira página do livro: ${titulo}`}
+          aria-label={`Uma página do livro: ${titulo}`}
         >
           <header className={s.cabeca}>
             <span className={s.numeral}>{numeral}</span>

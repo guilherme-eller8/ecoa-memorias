@@ -1,12 +1,11 @@
-// Cartão da ceia: o PDF que a família entrega (ou mostra na mesa) no dia 24, quando conta a novidade.
+// Cartão do presente: o PDF que a família entrega (ou mostra) no dia em que conta a novidade a quem conta.
 // Metade é a capa do livro (floresta, filete dourado); metade é o bilhete para quem vai contar.
 //
 // Uso:
-//   node scripts/cartao-ceia.mjs --para "Vô Jair" --titulo "O livro do vô Jair" \
+//   node scripts/cartao-presente.mjs --para "Vô Jair" --titulo "O livro do vô Jair" \
 //     --de "Ana, Pedro e Luísa" --saida assets/cartoes/cartao-vo-jair.pdf
 //
 // Precisa do Playwright com Chromium (já vem no ambiente do Claude Code; localmente: npx playwright install chromium).
-// A data da primeira página sai de lib/config.ts (DATA_PRIMEIRA_PAGINA).
 
 import { mkdirSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -23,31 +22,7 @@ function arg(nome, padrao) {
 const para = arg("para", "Pai");
 const titulo = arg("titulo", "O livro do meu pai");
 const de = arg("de", "Seus filhos");
-const saida = resolve(raiz, arg("saida", "assets/cartoes/cartao-ceia.pdf"));
-
-// A data da primeira página vem da fonte única de configuração
-const config = readFileSync(join(raiz, "lib/config.ts"), "utf8");
-const iso = /DATA_PRIMEIRA_PAGINA = "(\d{4})-(\d{2})-(\d{2})"/.exec(config);
-const MESES = [
-  "janeiro",
-  "fevereiro",
-  "março",
-  "abril",
-  "maio",
-  "junho",
-  "julho",
-  "agosto",
-  "setembro",
-  "outubro",
-  "novembro",
-  "dezembro",
-];
-const nPerguntas = Number(/PERGUNTAS_DE_NATAL = (\d+)/.exec(config)?.[1] ?? 3);
-const POR_EXTENSO = ["zero", "uma", "duas", "três", "quatro", "cinco"];
-const perguntas = `${POR_EXTENSO[nPerguntas] ?? nPerguntas} perguntas`;
-const dataPrimeiraPagina = iso
-  ? `${Number(iso[3])} de ${MESES[Number(iso[2]) - 1]}`
-  : "26 de dezembro";
+const saida = resolve(raiz, arg("saida", "assets/cartoes/cartao-presente.pdf"));
 
 const esc = (t) =>
   t.replace(
@@ -94,10 +69,10 @@ const html = `<!doctype html>
     <div class="mono">${monograma}</div>
   </section>
   <section class="bilhete">
-    <p class="ola">${esc(para)}, neste Natal a gente quer ouvir&nbsp;você.</p>
+    <p class="ola">${esc(para)}, a gente quer ouvir&nbsp;você.</p>
     <div class="texto">
-      <p>Hoje, na ceia, vêm ${perguntas}. Responda do seu jeito, em voz alta, e alguém da mesa grava.</p>
-      <p>No dia ${dataPrimeiraPagina}, chega a primeira página do seu livro, com um QR code que toca a sua voz.</p>
+      <p>Nos próximos meses, chegam perguntas pelo WhatsApp. Responda do seu jeito, por áudio, quando puder.</p>
+      <p>Cada história vira uma página do seu livro, com um QR code que toca a sua voz.</p>
     </div>
     <p class="assinatura">Com carinho, <em>${esc(de)}</em></p>
     <p class="pe">Ecoa Memórias</p>
