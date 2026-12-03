@@ -177,16 +177,12 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - A garantia, no fim da folha (3/11): "O começo é por nossa conta. Você só paga se gostar da primeira página. Se não gostar, ela fica com vocês."
 
 
-**Colofão (24/11, versão atual).** No desktop, a folha ocupa 8 colunas e o formulário 4, sem sticky: tudo cabe numa tela de 1440×900. Na folha, o preço em cima ("12x de R$ 38,92" e "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."); embaixo, duas colunas:
-- Esquerda: "Este é o preço da primeira edição. A partir de janeiro, o livro passa a custar R$ 697." · "Entre três irmãos, fica em cerca de R$ 156 para cada um." (pequeno) · a garantia "O começo é por nossa conta…".
-- Direita, em tamanho pequeno: "Neste valor, vocês recebem:"
-  - "O cartão para entregar na ceia e a primeira página no dia 26, em PDF."
-  - "Até um ano para contar as histórias, no ritmo de quem conta."
-  - "Cada história editada por uma pessoa, sem perder o jeito de falar."
-  - "Um grupo só da família, onde cada história chega no mesmo dia."
-  - "As mensagens secretas da família, cada uma numa página, com QR code."
-  - "O livro de capa dura A5 vertical, com 80 páginas coloridas em papel couché fosco: de 10 a 20 histórias, com fotos e um QR code que toca a voz."
-  - "Os áudios originais, para a família guardar."
+**Colofão (03/12, versão atual).** No desktop, a folha ocupa 8 colunas e o formulário 4, sem sticky: tudo cabe numa tela de 1440×900. Na folha:
+- Em cima, o preço ("12x de R$ 38,92" e "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."). Ao lado (desktop) ou logo abaixo (tablet e celular), em tamanho pequeno e `--tinta-2`: "Este é o preço da primeira edição. A partir de janeiro, o livro passa a custar R$ 697." · "Entre três irmãos, fica em cerca de R$ 156 para cada um."
+- Embaixo, o que o valor cobre em três tempos (três colunas no desktop, empilhados no resto), cada um com título no tamanho de destaque. A ordem do tempo responde "por quanto tempo vale":
+  - **"Antes de pagar"**: "O cartão para entregar na ceia e a primeira página no dia 26, em PDF." · "Você só paga se gostar dela. Se não gostar, ela fica com vocês." (a garantia, em peso 500)
+  - **"Por até um ano"** (`PRAZO_PARA_CONTAR`): "As perguntas no WhatsApp, no ritmo de quem conta." · "Cada história editada por uma pessoa, sem perder o jeito de falar." · "Um grupo só da família, onde cada história chega no mesmo dia." · "As mensagens secretas da família, cada uma numa página, com QR code." · "Vocês decidem quando fechar o livro."
+  - **"No fim"**: "O livro de capa dura A5 vertical, com 80 páginas coloridas em papel couché fosco: de 10 a 20 histórias, com fotos e um QR code que toca a voz." · "A versão digital do livro e os áudios originais ficam com vocês."
 
 À direita, o formulário:
 - Título (2/11): "Vamos conversar"
