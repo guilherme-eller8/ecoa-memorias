@@ -12,6 +12,7 @@ import {
   DATA_PRIMEIRA_PAGINA,
   formatarData,
   formatarPreco,
+  PAGINAS_LIVRO,
   PARCELAS_MAX,
   PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
@@ -35,7 +36,7 @@ const FICHAS: Ficha[] = [
   {
     aba: "Depois do prazo",
     pergunta: `O que acontece depois de ${PRAZO_PARA_CONTAR}?`,
-    resposta: `As perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até ${PRAZO_IMPRESSAO_INCLUSA}. Depois disso, ela continua garantida, com o valor reajustado no mesmo tanto que a gráfica reajustar. Se quiserem voltar a contar, dá para reabrir o livro, com um valor combinado antes.`,
+    resposta: `As perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até ${PRAZO_IMPRESSAO_INCLUSA} depois do pagamento. Depois disso, ainda dá para imprimir, com um novo orçamento da gráfica. Se quiserem voltar a contar, dá para reabrir o livro por mais ${PRAZO_PARA_CONTAR}, pelo preço em vigor na época.`,
   },
   {
     aba: "Tempo",
@@ -64,8 +65,7 @@ const FICHAS: Ficha[] = [
   {
     aba: "Edição",
     pergunta: "Quem edita as histórias? Fica fiel ao que foi contado?",
-    resposta:
-      "Uma pessoa ouve e edita cada história, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse. A família lê tudo e pode pedir ajustes antes da impressão.",
+    resposta: `Uma pessoa ouve e edita cada história, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse. A família lê tudo e pode pedir ajustes antes da impressão. O preço cobre até ${PAGINAS_LIVRO} páginas; se passar disso, as páginas a mais são orçadas com a gráfica e somadas antes de imprimir.`,
   },
   {
     aba: "Frete",

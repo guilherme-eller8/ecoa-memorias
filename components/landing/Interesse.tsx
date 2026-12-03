@@ -46,7 +46,7 @@ const TEMPOS: { titulo: string; itens: string[] }[] = [
   {
     titulo: "No fim",
     itens: [
-      `O livro de capa dura ${FORMATO_NOME}, com ${PAGINAS_LIVRO} páginas coloridas em ${PAPEL_LIVRO}: de 10 a 20 histórias, com fotos e um QR code que toca a voz.`,
+      `O livro de capa dura ${FORMATO_NOME}, com até ${PAGINAS_LIVRO} páginas coloridas em ${PAPEL_LIVRO}: de 10 a 20 histórias, com fotos e um QR code que toca a voz.`,
       "A versão digital do livro e os áudios originais ficam com vocês.",
     ],
   },

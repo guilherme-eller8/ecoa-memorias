@@ -13,6 +13,7 @@ import {
   formatarPreco,
   LIVROS_NA_EDICAO,
   MARCA,
+  PAGINAS_LIVRO,
   PARCELAS_MAX,
   PERGUNTAS_DE_NATAL,
   porExtenso,
@@ -161,6 +162,12 @@ export default function Termos() {
           e pede os ajustes. Só imprimimos com o seu ok.
         </p>
         <p>
+          O preço cobre o livro com até {PAGINAS_LIVRO} páginas. Se as histórias
+          passarem disso, as páginas a mais são orçadas com a gráfica e somadas
+          ao valor no momento da impressão. Mostramos o orçamento antes, e só
+          imprimimos com o seu ok.
+        </p>
+        <p>
           Depois do ok, erros no conteúdo aprovado não dão direito a reimpressão
           sem custo. Defeito de impressão ou dano no transporte, sim: nesses
           casos, refazemos e reenviamos sem custo.
@@ -187,15 +194,16 @@ export default function Termos() {
         </p>
         <p>
           A impressão do livro está incluída no preço se a família fechar o
-          livro em até {PRAZO_IMPRESSAO_INCLUSA}, contados do mesmo dia em que
-          começa o prazo para contar. Depois disso, a impressão continua
-          garantida, mas o valor dela pode ser reajustado no mesmo tanto que a
-          gráfica reajustar o preço dela. Mostramos a conta antes de cobrar.
+          livro em até {PRAZO_IMPRESSAO_INCLUSA}, contados do pagamento. Depois
+          disso, ainda dá para imprimir: pedimos um novo orçamento à gráfica e o
+          reajuste que ela aplicar é somado ao valor. Mostramos a conta antes de
+          cobrar.
         </p>
         <p>
           Se quiserem voltar a contar histórias depois do prazo, dá para reabrir
-          o livro. O valor da reabertura é combinado com vocês antes, pelo
-          WhatsApp.
+          o livro por mais {PRAZO_PARA_CONTAR}. A reabertura é uma nova
+          contratação, pelo preço em vigor na época, que pode ser diferente do
+          preço pago hoje.
         </p>
       </Bloco>
 

@@ -17,7 +17,8 @@ Edição de Natal 2026:
 - Começa na ceia: 3 perguntas no WhatsApp antes do Natal; quem conta responde na ceia (alguém da mesa grava, ou a própria pessoa pelo WhatsApp).
 - No dia 26 de dezembro, a primeira página do livro em PDF, com o QR que toca a voz. É grátis; se a família não gostar, não paga e a página fica com ela.
 - Se seguir: até 1 ano para contar as histórias, no ritmo de quem conta; a família decide quando fechar e imprimir. Sem renovação automática.
-- Depois do prazo: não se grava nem edita mais; a versão digital e os áudios ficam com a família. A impressão está no preço se o livro fechar em até 1 ano e 3 meses; depois, continua garantida com o reajuste da gráfica. A família pode reabrir o livro (valor combinado).
+- Depois do prazo: não se grava nem edita mais; a versão digital e os áudios ficam com a família. A impressão está no preço se o livro fechar em até 1 ano e 3 meses depois do pagamento; depois, novo orçamento da gráfica e o reajuste é somado. Reabrir = novo período de 1 ano, pelo preço em vigor na época (sem garantia do preço atual).
+- Os R$ 467 cobrem o livro de até 80 páginas; páginas a mais são orçadas com a gráfica e somadas na impressão.
 - R$ 467 por livro. Exemplares extras: a família encomenda direto com a gráfica, sem cobrança da Ecoa.
 
 ## Fase atual: captação de interesse
@@ -65,7 +66,7 @@ FORMATO_NOME = "A5 vertical"
 PAGINAS_LIVRO = 80                 // capa 4x0 laminação fosca; miolo 4x4 couché fosco 115 g
 PAPEL_LIVRO = "papel couché fosco"
 PRAZO_PARA_CONTAR = "um ano"       // "até um ano"; sem renovação automática
-PRAZO_IMPRESSAO_INCLUSA = "um ano e três meses" // impressão no preço até aqui; depois, com o reajuste da gráfica
+PRAZO_IMPRESSAO_INCLUSA = "um ano e três meses" // contado do pagamento; depois, novo orçamento da gráfica
 WHATSAPP_NUMERO = "55XXXXXXXXXXX"  // placeholder
 EMAIL_CONTATO = "contato@ecoamemorias.com.br" // placeholder
 IMAGES = { ... }                   // todos os caminhos de imagem
