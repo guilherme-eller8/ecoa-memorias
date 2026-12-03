@@ -11,12 +11,14 @@ import {
   formatarPreco,
   LIVROS_NA_EDICAO,
   MARCA,
+  MESES_DO_PLANO,
   PAGINAS_LIVRO,
   PARCELAS_MAX,
   PARCELAS_SEM_JUROS,
   PRAZO_DEVOLUCAO_DIAS,
   PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
+  PRECO_LIVRO,
   RESPONSAVEL,
   TERMOS_VERSAO,
   WHATSAPP_PRONTO,
@@ -38,8 +40,8 @@ export default function Termos() {
     >
       <p className="mt-8">
         Aqui estão as regras para usar este site e para contratar um livro da{" "}
-        {MARCA}. Escrevemos do jeito mais simples que conseguimos. Ao marcar o
-        aceite no formulário, ou ao pagar pelo livro, você concorda com elas.
+        {MARCA}. Escrevemos do jeito mais simples que conseguimos. Ao enviar o
+        formulário, ou ao pagar pelo livro, você concorda com elas.
       </p>
 
       <Bloco titulo="Quem somos">
@@ -95,15 +97,15 @@ export default function Termos() {
           O livro custa {formatarPreco()} no Pix, ou no cartão em até{" "}
           {PARCELAS_SEM_JUROS}x de {formatarParcela()} sem juros. Em até{" "}
           {PARCELAS_MAX}x, com os juros da maquininha, que ficam por conta de
-          quem paga. O frete é à parte e calculado para o seu CEP.
+          quem paga. O frete é à parte e pago só no envio do livro, pelo valor
+          da entrega para o seu CEP; avisamos o valor antes de enviar.
         </p>
         <p>
-          Quem quiser mais exemplares encomenda direto com a gráfica que imprime
-          o livro: passamos o contato, e a {MARCA} não cobra nada por isso.
-        </p>
-        <p>
-          O pagamento é feito de uma vez, antes do começo. Este valor já tem o
-          desconto de Natal.
+          O pagamento é feito de uma vez, antes do começo, e vale pelo plano de{" "}
+          {PRAZO_PARA_CONTAR}. O site mostra também esse valor dividido por{" "}
+          {MESES_DO_PLANO} meses ({formatarParcela(PRECO_LIVRO, MESES_DO_PLANO)}{" "}
+          por mês) só como referência: não é uma mensalidade nem uma parcela, e
+          não há assinatura nem renovação automática.
         </p>
       </Bloco>
 
@@ -203,9 +205,12 @@ export default function Termos() {
 
       <Bloco titulo="Os áudios dos QR codes">
         <p>
-          Guardamos os áudios que tocam nos QR codes enquanto a família quiser.
-          Se pedir para apagar, apagamos, e os QR codes param de tocar. O resto
-          da nossa cópia é apagado 90 dias depois da entrega, como explica a{" "}
+          Os áudios que tocam nos QR codes ficam guardados sem prazo para
+          expirar. Se a família pedir para apagar, apagamos, e os QR codes param
+          de tocar. Se um dia a {MARCA} encerrar as atividades, avisamos a
+          família com pelo menos 90 dias de antecedência; os arquivos de áudio
+          já estão com vocês desde a entrega. O resto da nossa cópia é apagado
+          90 dias depois da entrega, como explica a{" "}
           <Button variant="link" href="/privacidade">
             Política de privacidade
           </Button>

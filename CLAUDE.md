@@ -15,16 +15,19 @@ A Ecoa Memórias produz livros de memórias de capa dura a partir de histórias 
 Edição de Natal 2026:
 - 10 livros. Inscrições abertas enquanto houver vaga.
 - Tudo começa no pagamento (03/12): não há etapa grátis nem primeira página de teste. Depois de pagar, a família escolhe as perguntas e a Ecoa dá as boas-vindas a quem conta; só começa quando a pessoa topa. Devolução integral por qualquer motivo (inclusive quem conta não querer) em até 30 dias do pagamento, se o livro ainda não foi para a impressão.
-- R$ 467 com desconto de Natal: no Pix, em até 3x sem juros ou em até 12x com os juros da maquininha. Sem preço de antes, sem riscado e sem prometer preço para depois do Natal.
+- R$ 467 pelo plano de um ano, cobrados de uma vez: no Pix, em até 3x sem juros ou em até 12x com os juros da maquininha. A página destaca o equivalente por mês (R$ 38,92) só como referência, com o total logo abaixo; nunca "12x de R$ 38,92". Sem assinatura mensal, sem preço de antes, sem riscado.
 - Se seguir: até 1 ano, contado do pagamento, para contar as histórias, no ritmo de quem conta; a família decide quando fechar e imprimir. Sem renovação automática.
 - Depois do prazo: não se grava nem edita mais; a versão digital e os áudios ficam com a família. A impressão está no preço se o livro fechar em até 1 ano e 3 meses depois do pagamento; depois, novo orçamento da gráfica e a família paga só a diferença. Reabrir = novo período de 1 ano, pelo preço em vigor na época (sem garantia do preço atual).
 - Os R$ 467 cobrem o livro de até 80 páginas; páginas a mais são orçadas com a gráfica e somadas na impressão.
-- R$ 467 por livro. Exemplares extras: a família encomenda direto com a gráfica, sem cobrança da Ecoa.
+- R$ 467 por livro. Exemplares extras não são assunto da Ecoa: nenhuma menção na página nem nos Termos.
+- Os QR codes não expiram: os áudios ficam guardados sem prazo, até a família pedir para apagar.
+- Frete à parte, pago só no envio do livro, pelo valor da entrega para o CEP.
 
-## Fase atual: captação de interesse
-- NÃO existe checkout.
-- O CTA "Quero começar" (`CTA_TEXTO`) grava um lead; o fechamento é manual, por WhatsApp e Pix.
-- Não construa pagamento, cadastro pós-compra, login de cliente nem área do cliente sem pedido explícito.
+## Fase atual: venda por link de pagamento
+- O checkout é um link de pagamento externo (`CHECKOUT_URL`; vazio enquanto não configurado). O site não processa pagamento.
+- O CTA "Quero começar" (`CTA_TEXTO`): no hero, rola até o preço; no colofão e no fecho, abre o checkout. Sem `CHECKOUT_URL`, abre o WhatsApp com a mensagem pronta.
+- O formulário ("Prefere conversar antes?") grava um lead para quem quer falar antes de pagar.
+- Não construa cadastro pós-compra, login de cliente nem área do cliente sem pedido explícito.
 
 ## Stack
 - Next.js (App Router, versão estável atual) + TypeScript strict
@@ -54,7 +57,9 @@ MARCA = "Ecoa Memórias"
 EDICAO = "natal-2026"
 LIVROS_NA_EDICAO = 10
 CTA_TEXTO = "Quero começar"        // texto de todo botão de interesse
-PRECO_LIVRO = 467                  // com desconto de Natal; exibir "R$ 467" + "até 3x de R$ 155,67 sem juros"
+PRECO_LIVRO = 467                  // plano de um ano; exibir "R$ 38,92 por mês" + "R$ 467, cobrados de uma vez"
+MESES_DO_PLANO = 12                // só para o equivalente por mês
+CHECKOUT_URL = ""                  // link de pagamento; vazio = botões caem no WhatsApp
 PRAZO_DEVOLUCAO_DIAS = 30          // devolução integral, contada do pagamento, se o livro não foi impresso
 DEVOLUCAO_SEM_IMPRESSAO = 149      // quem conta parou e a família preferiu o PDF
 PARCELAS_SEM_JUROS = 3             // cartão sem juros
@@ -149,14 +154,14 @@ Leia a tabela "House rules" em `.claude/skills/design-taste-frontend/SKILL.md`. 
 
 ### Obrigatório
 - Tipografia grande como protagonista, conteúdo completo em cada seção.
-- Sem escassez na página (decisão do fundador, 24/11): as vagas saíram do colofão e do hero; as 10 vagas continuam só nos Termos. O desconto de Natal (03/12) aparece sem data-limite e sem contador.
+- Sem escassez na página (decisão do fundador, 24/11): as vagas saíram do colofão e do hero; as 10 vagas continuam só nos Termos. Sem desconto anunciado (saiu em 03/12).
 - Parecer o site de uma pequena editora cuidadosa, não uma página de vendas.
 
 ## Copy
 - Português brasileiro, caloroso, frases curtas.
 - Para se referir de forma genérica a quem conta as histórias, use "quem conta".
 - O trocadilho com "ecoar" aparece no máximo uma vez na página.
-- Fotos são ilustrativas: nunca recebem nomes nem citações atribuídas. Exceção: as fotos reais dos livros dos avós do fundador (seção 2c), que não são ilustrativas.
+- Fotos são ilustrativas: nunca recebem nomes nem citações atribuídas. Exceções, por serem reais: as fotos dos livros dos avós do fundador (seção 2c) e a página e a voz do Marcelo na seção 5 (`AUDIOS.marcelo`).
 - Copy entre aspas na spec é final. Se quebrar a regra das 2 linhas, proponha o corte e pergunte; não reescreva sozinho.
 
 ## Como trabalhar

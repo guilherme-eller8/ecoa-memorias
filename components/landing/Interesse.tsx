@@ -1,9 +1,13 @@
 import type { CSSProperties } from "react";
+import { BotaoInteresse } from "@/components/ui/BotaoInteresse";
 import { Section } from "@/components/ui/Section";
 import {
   formatarParcela,
   formatarPreco,
+  FORMATO_LIVRO,
   FORMATO_NOME,
+  GRAMATURA_MIOLO,
+  MESES_DO_PLANO,
   PAPEL_LIVRO,
   PARCELAS_MAX,
   PARCELAS_SEM_JUROS,
@@ -29,7 +33,7 @@ const TEMPOS: { titulo: string; itens: string[] }[] = [
     titulo: `Por até ${PRAZO_PARA_CONTAR}`,
     itens: [
       "As perguntas no WhatsApp, no ritmo de quem conta.",
-      "O livro vai tomando forma com as histórias narradas e editadas numa qualidade superior, junto com o áudio real no QR code.",
+      "Cada história escrita a partir da voz de quem conta, sem inventar nada: o que faltar vira pergunta para a próxima conversa.",
       "Um grupo só da família, onde cada história chega no mesmo dia.",
       "As mensagens secretas da família, cada uma numa página, com QR code.",
       "Vocês decidem quando fechar o livro.",
@@ -38,16 +42,17 @@ const TEMPOS: { titulo: string; itens: string[] }[] = [
   {
     titulo: "No fim",
     itens: [
-      `O livro de capa dura ${FORMATO_NOME}, com páginas coloridas em ${PAPEL_LIVRO}, fotos e um QR code que toca a voz.`,
+      `O livro de capa dura, ${FORMATO_NOME} (${FORMATO_LIVRO}), com páginas coloridas em ${PAPEL_LIVRO} ${GRAMATURA_MIOLO} e as fotos de vocês.`,
+      "Um QR code em cada história, que toca a voz e não expira.",
       "A versão digital do livro e os áudios originais ficam com vocês.",
     ],
   },
 ];
 
 /**
- * O colofão da edição e o formulário, numa tela só no desktop. Na folha (8 colunas), o preço à vista com
- * as condições do cartão, com o desconto de Natal e a divisão entre irmãos ao lado; embaixo, o que o
- * valor cobre em três tempos. O formulário fica nas 4 colunas restantes.
+ * O colofão da edição e o formulário, numa tela só no desktop. Na folha (8 colunas), o equivalente por
+ * mês, o total do plano de um ano e as condições do cartão, com o botão do pagamento ao lado; embaixo, o
+ * que o valor cobre em três tempos. O formulário (para quem prefere conversar antes) fica nas 4 colunas.
  */
 export function Interesse() {
   return (
@@ -57,29 +62,36 @@ export function Interesse() {
         data-entra
         style={ordem(1)}
       >
-        <div className="grid gap-5 lg:grid-cols-[auto_1fr] lg:items-end lg:gap-10">
+        <div className="grid gap-8 lg:grid-cols-[auto_1fr] lg:items-end lg:gap-10">
           <div>
-            {/* O total à vista; as condições do cartão logo abaixo (3x sem juros; 12x só com juros) */}
-            <p className="text-display font-medium">{formatarPreco()}</p>
-            <p className="mt-3 max-w-[46ch]">
-              no Pix, ou em até{" "}
+            {/* O equivalente por mês em destaque; logo abaixo, o total cobrado de uma vez e as condições.
+                Nunca "12x de R$ 38,92": no cartão, 12x tem juros. */}
+            <p className="text-display font-medium">
+              {formatarParcela(PRECO_LIVRO, MESES_DO_PLANO)}
+              <span className="text-destaque"> por mês</span>
+            </p>
+            <p className="text-destaque mt-3 font-medium">
+              No plano de {PRAZO_PARA_CONTAR}: {formatarPreco()}, cobrados de
+              uma vez.
+            </p>
+            <p className="mt-3 max-w-[50ch]">
+              No Pix, ou em até{" "}
               <span className="whitespace-nowrap">
                 {PARCELAS_SEM_JUROS}x de {formatarParcela()}
               </span>{" "}
               sem juros no cartão. Em até {PARCELAS_MAX}x, com os juros da
-              maquininha. Frete à parte.
+              maquininha. Frete à parte, pago só no envio.
             </p>
           </div>
           <div className="max-w-[44ch] lg:max-w-[30ch] lg:pb-1.5">
-            {/* O desconto de Natal, sem preço de antes nem promessa de preço depois */}
-            <p className="text-destaque font-medium">Desconto de Natal</p>
-            {/* Presente de irmãos: o valor dividido, sem desconto e sem preço riscado */}
-            <p className="text-pequeno text-tinta-2 mt-1.5">
-              Entre três irmãos, fica em cerca de{" "}
-              <span className="whitespace-nowrap">
-                {formatarPreco(Math.round(PRECO_LIVRO / 3))}
-              </span>{" "}
-              para cada um.
+            {/* O gatilho do pagamento: o checkout, ou o WhatsApp enquanto ele não está configurado */}
+            <BotaoInteresse
+              posicao="preco"
+              className="w-full whitespace-nowrap sm:w-auto"
+            />
+            <p className="text-pequeno text-tinta-2 mt-3">
+              Depois do pagamento, falamos com você pelo WhatsApp para escolher
+              as perguntas.
             </p>
           </div>
         </div>
