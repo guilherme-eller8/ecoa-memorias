@@ -16,8 +16,8 @@ Edição de Natal 2026:
 - 10 livros. Inscrições abertas enquanto houver vaga.
 - Começa na ceia: 3 perguntas no WhatsApp antes do Natal; quem conta responde na ceia (alguém da mesa grava, ou a própria pessoa pelo WhatsApp).
 - No dia 26 de dezembro, a primeira página do livro em PDF, com o QR que toca a voz. É grátis; se a família não gostar, não paga e a página fica com ela.
-- Se seguir: até 1 ano para contar as histórias, no ritmo de quem conta; a família decide quando fechar e imprimir. Sem renovação automática.
-- Depois do prazo: não se grava nem edita mais; a versão digital e os áudios ficam com a família. A impressão está no preço se o livro fechar em até 1 ano e 3 meses depois do pagamento; depois, novo orçamento da gráfica e o reajuste é somado. Reabrir = novo período de 1 ano, pelo preço em vigor na época (sem garantia do preço atual).
+- Se seguir: até 1 ano, contado do pagamento, para contar as histórias, no ritmo de quem conta; a família decide quando fechar e imprimir. Sem renovação automática.
+- Depois do prazo: não se grava nem edita mais; a versão digital e os áudios ficam com a família. A impressão está no preço se o livro fechar em até 1 ano e 3 meses depois do pagamento; depois, novo orçamento da gráfica e a família paga só a diferença. Reabrir = novo período de 1 ano, pelo preço em vigor na época (sem garantia do preço atual).
 - Os R$ 467 cobrem o livro de até 80 páginas; páginas a mais são orçadas com a gráfica e somadas na impressão.
 - R$ 467 por livro. Exemplares extras: a família encomenda direto com a gráfica, sem cobrança da Ecoa.
 

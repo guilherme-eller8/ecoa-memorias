@@ -36,7 +36,7 @@ const FICHAS: Ficha[] = [
   {
     aba: "Depois do prazo",
     pergunta: `O que acontece depois de ${PRAZO_PARA_CONTAR}?`,
-    resposta: `As perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até ${PRAZO_IMPRESSAO_INCLUSA} depois do pagamento. Depois disso, ainda dá para imprimir, com um novo orçamento da gráfica. Se quiserem voltar a contar, dá para reabrir o livro por mais ${PRAZO_PARA_CONTAR}, pelo preço em vigor na época.`,
+    resposta: `Um ano depois do pagamento, as perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até ${PRAZO_IMPRESSAO_INCLUSA} depois do pagamento. Depois disso, ainda dá para imprimir: vocês pagam só a diferença do novo orçamento da gráfica. Se quiserem voltar a contar, dá para reabrir o livro por mais ${PRAZO_PARA_CONTAR}, pelo preço em vigor na época.`,
   },
   {
     aba: "Tempo",

@@ -91,11 +91,11 @@ export default function Termos() {
         </p>
         <p>
           Se vocês decidirem seguir, mandamos as boas-vindas a quem conta e só
-          continuamos quando a pessoa disser que topa. A partir daí, vocês têm
-          até {PRAZO_PARA_CONTAR} para contar as histórias: as perguntas seguem
-          no ritmo de quem conta, e ela responde por áudio quando puder. A
-          família decide quando fechar o livro e mandar para a impressão. Não há
-          renovação automática.
+          continuamos quando a pessoa disser que topa. Vocês têm até{" "}
+          {PRAZO_PARA_CONTAR}, contado do pagamento, para contar as histórias:
+          as perguntas seguem no ritmo de quem conta, e ela responde por áudio
+          quando puder. A família decide quando fechar o livro e mandar para a
+          impressão. Não há renovação automática.
         </p>
       </Bloco>
 
@@ -178,26 +178,26 @@ export default function Termos() {
         <p>
           A primeira página chega no dia {primeiraPagina}. Se as respostas
           chegarem depois da ceia, ela chega logo depois delas. Se vocês
-          decidirem seguir, têm até {PRAZO_PARA_CONTAR} para contar as
-          histórias. Quando a família fechar o livro, combinamos a data de
-          entrega, com tempo para a revisão da prova e a impressão. Entregamos
-          em todo o Brasil. Se a transportadora atrasar, acompanhamos até a
-          entrega e mantemos você informado.
+          decidirem seguir, têm até {PRAZO_PARA_CONTAR}, contado do pagamento,
+          para contar as histórias. Quando a família fechar o livro, combinamos
+          a data de entrega, com tempo para a revisão da prova e a impressão.
+          Entregamos em todo o Brasil. Se a transportadora atrasar, acompanhamos
+          até a entrega e mantemos você informado.
         </p>
       </Bloco>
 
       <Bloco titulo="Depois do prazo para contar">
         <p>
-          Quando o prazo de {PRAZO_PARA_CONTAR} acaba, as perguntas param, e não
-          dá mais para gravar nem editar histórias. A versão digital do livro e
-          os áudios originais continuam com vocês.
+          Quando o prazo de {PRAZO_PARA_CONTAR}, contado do pagamento, acaba, as
+          perguntas param, e não dá mais para gravar nem editar histórias. A
+          versão digital do livro e os áudios originais continuam com vocês.
         </p>
         <p>
           A impressão do livro está incluída no preço se a família fechar o
           livro em até {PRAZO_IMPRESSAO_INCLUSA}, contados do pagamento. Depois
-          disso, ainda dá para imprimir: pedimos um novo orçamento à gráfica e o
-          reajuste que ela aplicar é somado ao valor. Mostramos a conta antes de
-          cobrar.
+          disso, ainda dá para imprimir: pedimos um novo orçamento à gráfica, e
+          vocês pagam só a diferença entre ele e o preço da impressão na época
+          do pagamento. Mostramos a conta antes de cobrar.
         </p>
         <p>
           Se quiserem voltar a contar histórias depois do prazo, dá para reabrir
