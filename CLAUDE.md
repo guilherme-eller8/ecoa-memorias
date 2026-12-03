@@ -15,7 +15,7 @@ A Ecoa Memórias produz livros de memórias de capa dura a partir de histórias 
 Edição de Natal 2026:
 - 10 livros. Inscrições abertas enquanto houver vaga.
 - Tudo começa no pagamento (03/12): não há etapa grátis nem primeira página de teste. Depois de pagar, a família escolhe as perguntas e a Ecoa dá as boas-vindas a quem conta; só começa quando a pessoa topa. Devolução integral por qualquer motivo (inclusive quem conta não querer) em até 30 dias do pagamento, se o livro ainda não foi para a impressão.
-- R$ 467 com desconto de Natal. Na página, sempre em parcelas (12x); sem preço de antes, sem riscado e sem prometer preço para depois do Natal.
+- R$ 467 com desconto de Natal: no Pix, em até 3x sem juros ou em até 12x com os juros da maquininha. Sem preço de antes, sem riscado e sem prometer preço para depois do Natal.
 - Se seguir: até 1 ano, contado do pagamento, para contar as histórias, no ritmo de quem conta; a família decide quando fechar e imprimir. Sem renovação automática.
 - Depois do prazo: não se grava nem edita mais; a versão digital e os áudios ficam com a família. A impressão está no preço se o livro fechar em até 1 ano e 3 meses depois do pagamento; depois, novo orçamento da gráfica e a família paga só a diferença. Reabrir = novo período de 1 ano, pelo preço em vigor na época (sem garantia do preço atual).
 - Os R$ 467 cobrem o livro de até 80 páginas; páginas a mais são orçadas com a gráfica e somadas na impressão.
@@ -54,10 +54,11 @@ MARCA = "Ecoa Memórias"
 EDICAO = "natal-2026"
 LIVROS_NA_EDICAO = 10
 CTA_TEXTO = "Quero começar"        // texto de todo botão de interesse
-PRECO_LIVRO = 467                  // com desconto de Natal; exibir em parcelas: "12x de R$ 38,92"
+PRECO_LIVRO = 467                  // com desconto de Natal; exibir "R$ 467" + "até 3x de R$ 155,67 sem juros"
 PRAZO_DEVOLUCAO_DIAS = 30          // devolução integral, contada do pagamento, se o livro não foi impresso
 DEVOLUCAO_SEM_IMPRESSAO = 149      // quem conta parou e a família preferiu o PDF
-PARCELAS_MAX = 12
+PARCELAS_SEM_JUROS = 3             // cartão sem juros
+PARCELAS_MAX = 12                  // cartão com os juros da maquininha
 FORMATO_LIVRO = "14,8 × 21 cm"     // A5 vertical; os desenhos de livro tiram a proporção daqui
 FORMATO_NOME = "A5 vertical"
 PAGINAS_LIVRO = 80                 // capa 4x0 laminação fosca; miolo 4x4 couché fosco 115 g

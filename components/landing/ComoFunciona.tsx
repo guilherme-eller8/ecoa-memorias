@@ -3,7 +3,7 @@ import { BookCover } from "@/components/ui/BookCover";
 import { PaginaSolta } from "@/components/ui/PaginaSolta";
 import { Section } from "@/components/ui/Section";
 import { WhatsAppChat } from "@/components/ui/WhatsAppChat";
-import { IMAGES, PRAZO_PARA_CONTAR } from "@/lib/config";
+import { IMAGES } from "@/lib/config";
 import { existeEmPublic } from "@/lib/imagens";
 import { Trilha } from "./Trilha";
 
@@ -29,9 +29,8 @@ const MOMENTOS: Momento[] = [
   {
     colunas: "lg:col-span-3",
     largura: "max-w-[360px]",
-    titulo: "A primeira pergunta chega.",
-    texto:
-      "Vocês escolhem as perguntas, ou usam as nossas. Damos as boas-vindas a quem conta e, quando a pessoa topa, as perguntas chegam pelo WhatsApp. Ela responde por áudio, quando puder.",
+    titulo: "O primeiro áudio.",
+    texto: "Grave uma conversa ou envie uma pergunta no WhatsApp do seu pai.",
     respiro: "lg:h-10",
     visual: (
       <WhatsAppChat
@@ -84,7 +83,8 @@ const MOMENTOS: Momento[] = [
     colunas: "lg:col-span-3",
     largura: "max-w-[360px]",
     titulo: "Vocês fecham, o livro chega.",
-    texto: `Vocês têm até ${PRAZO_PARA_CONTAR}, contado do pagamento, para contar as histórias. Quando decidirem fechar, mandamos a prova, e o livro de capa dura chega em casa.`,
+    texto:
+      "Depois da revisão de vocês, enviamos para a gráfica, e o livro de capa dura chega prontinho na casa de vocês!",
     respiro: "lg:h-[120px]",
     visual: (
       // No celular a capa sai: o topo da página já mostra uma

@@ -4,9 +4,9 @@ import {
   formatarParcela,
   formatarPreco,
   FORMATO_NOME,
-  PAGINAS_LIVRO,
   PAPEL_LIVRO,
   PARCELAS_MAX,
+  PARCELAS_SEM_JUROS,
   PRAZO_DEVOLUCAO_DIAS,
   PRAZO_PARA_CONTAR,
   PRECO_LIVRO,
@@ -23,17 +23,13 @@ const GARANTIA = `Até ${PRAZO_DEVOLUCAO_DIAS} dias para desistir, com devoluç�
 const TEMPOS: { titulo: string; itens: string[] }[] = [
   {
     titulo: "No começo",
-    itens: [
-      "Vocês escolhem as perguntas, ou usam as nossas.",
-      "Um cartão em PDF para dar a notícia e as boas-vindas a quem conta.",
-      GARANTIA,
-    ],
+    itens: ["Vocês escolhem as perguntas, ou usam as nossas.", GARANTIA],
   },
   {
     titulo: `Por até ${PRAZO_PARA_CONTAR}`,
     itens: [
       "As perguntas no WhatsApp, no ritmo de quem conta.",
-      "Cada história editada por uma pessoa, sem perder o jeito de falar.",
+      "O livro vai tomando forma com as histórias narradas e editadas numa qualidade superior, junto com o áudio real no QR code.",
       "Um grupo só da família, onde cada história chega no mesmo dia.",
       "As mensagens secretas da família, cada uma numa página, com QR code.",
       "Vocês decidem quando fechar o livro.",
@@ -42,15 +38,15 @@ const TEMPOS: { titulo: string; itens: string[] }[] = [
   {
     titulo: "No fim",
     itens: [
-      `O livro de capa dura ${FORMATO_NOME}, com até ${PAGINAS_LIVRO} páginas coloridas em ${PAPEL_LIVRO}: de 10 a 20 histórias, com fotos e um QR code que toca a voz.`,
+      `O livro de capa dura ${FORMATO_NOME}, com páginas coloridas em ${PAPEL_LIVRO}, fotos e um QR code que toca a voz.`,
       "A versão digital do livro e os áudios originais ficam com vocês.",
     ],
   },
 ];
 
 /**
- * O colofão da edição e o formulário, numa tela só no desktop. Na folha (8 colunas), o preço de Natal em
- * parcelas, com o desconto de Natal e a divisão entre irmãos ao lado; embaixo, o que o
+ * O colofão da edição e o formulário, numa tela só no desktop. Na folha (8 colunas), o preço à vista com
+ * as condições do cartão, com o desconto de Natal e a divisão entre irmãos ao lado; embaixo, o que o
  * valor cobre em três tempos. O formulário fica nas 4 colunas restantes.
  */
 export function Interesse() {
@@ -63,28 +59,25 @@ export function Interesse() {
       >
         <div className="grid gap-5 lg:grid-cols-[auto_1fr] lg:items-end lg:gap-10">
           <div>
-            {/* A parcela é o número que pesa na decisão; o total vem logo abaixo, menor */}
-            <p className="text-display font-medium">
-              {PARCELAS_MAX}x de{" "}
-              <span className="whitespace-nowrap">{formatarParcela()}</span>
-            </p>
-            <p className="mt-3">
-              sem juros no cartão, ou{" "}
+            {/* O total à vista; as condições do cartão logo abaixo (3x sem juros; 12x só com juros) */}
+            <p className="text-display font-medium">{formatarPreco()}</p>
+            <p className="mt-3 max-w-[46ch]">
+              no Pix, ou em até{" "}
               <span className="whitespace-nowrap">
-                {formatarPreco()} no Pix
-              </span>
-              . Frete à parte.
+                {PARCELAS_SEM_JUROS}x de {formatarParcela()}
+              </span>{" "}
+              sem juros no cartão. Em até {PARCELAS_MAX}x, com os juros da
+              maquininha. Frete à parte.
             </p>
           </div>
           <div className="max-w-[44ch] lg:max-w-[30ch] lg:pb-1.5">
             {/* O desconto de Natal, sem preço de antes nem promessa de preço depois */}
             <p className="text-destaque font-medium">Desconto de Natal</p>
-            {/* Presente de irmãos: a parcela dividida, sem desconto e sem preço riscado */}
+            {/* Presente de irmãos: o valor dividido, sem desconto e sem preço riscado */}
             <p className="text-pequeno text-tinta-2 mt-1.5">
               Entre três irmãos, fica em cerca de{" "}
               <span className="whitespace-nowrap">
-                {formatarPreco(Math.round(PRECO_LIVRO / PARCELAS_MAX / 3))} por
-                mês
+                {formatarPreco(Math.round(PRECO_LIVRO / 3))}
               </span>{" "}
               para cada um.
             </p>

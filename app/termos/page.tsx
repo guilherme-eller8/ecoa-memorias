@@ -13,6 +13,7 @@ import {
   MARCA,
   PAGINAS_LIVRO,
   PARCELAS_MAX,
+  PARCELAS_SEM_JUROS,
   PRAZO_DEVOLUCAO_DIAS,
   PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
@@ -91,9 +92,10 @@ export default function Termos() {
 
       <Bloco titulo="Preço e pagamento">
         <p>
-          O livro custa {formatarPreco()} no Pix ou {PARCELAS_MAX}x de{" "}
-          {formatarParcela()} sem juros no cartão. O frete é à parte e calculado
-          para o seu CEP.
+          O livro custa {formatarPreco()} no Pix, ou no cartão em até{" "}
+          {PARCELAS_SEM_JUROS}x de {formatarParcela()} sem juros. Em até{" "}
+          {PARCELAS_MAX}x, com os juros da maquininha, que ficam por conta de
+          quem paga. O frete é à parte e calculado para o seu CEP.
         </p>
         <p>
           Quem quiser mais exemplares encomenda direto com a gráfica que imprime
@@ -156,10 +158,10 @@ export default function Termos() {
           e pede os ajustes. Só imprimimos com o seu ok.
         </p>
         <p>
-          O preço cobre o livro com até {PAGINAS_LIVRO} páginas. Se as histórias
-          passarem disso, as páginas a mais são orçadas com a gráfica e somadas
-          ao valor no momento da impressão. Mostramos o orçamento antes, e só
-          imprimimos com o seu ok.
+          O preço cobre o livro com até {PAGINAS_LIVRO} páginas, o que costuma
+          dar de 10 a 20 histórias. Se as histórias passarem disso, as páginas a
+          mais são orçadas com a gráfica e somadas ao valor no momento da
+          impressão. Mostramos o orçamento antes, e só imprimimos com o seu ok.
         </p>
         <p>
           Depois do ok, erros no conteúdo aprovado não dão direito a reimpressão

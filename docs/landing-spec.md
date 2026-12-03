@@ -129,9 +129,9 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 
 | Título | Texto | Visual |
 |---|---|---|
-| "A primeira pergunta chega." | "Vocês escolhem as perguntas, ou usam as nossas. Damos as boas-vindas a quem conta e, quando a pessoa topa, as perguntas chegam pelo WhatsApp. Ela responde por áudio, quando puder." | WhatsAppChat: "Hoje", "Que bom que o senhor topou! Para começar: como o senhor conheceu a vó?" e a resposta em áudio de 4:07 |
+| "O primeiro áudio." | "Grave uma conversa ou envie uma pergunta no WhatsApp do seu pai." (03/12, do fundador) | WhatsAppChat: "Hoje", "Que bom que o senhor topou! Para começar: como o senhor conheceu a vó?" e a resposta em áudio de 4:07 |
 | "Cada história vira uma página." | "O áudio chega no mesmo dia ao grupo da família. Depois, volta editado por uma pessoa: a história inteira, com foto e o QR code que toca a voz." | `PaginaSolta`, duas folhas A5: à esquerda a foto `antiga-casamento`; à direita "I", o QR "ouça a voz", "Como conheci a sua avó", "1961" e três parágrafos. No celular, uma folha só com a foto dentro. |
-| "Vocês fecham, o livro chega." | "Vocês têm até um ano, contado do pagamento, para contar as histórias. Quando decidirem fechar, mandamos a prova, e o livro de capa dura chega em casa." | BookCover vinho "Caminhos que percorri" (só do tablet para cima) |
+| "Vocês fecham, o livro chega." | "Depois da revisão de vocês, enviamos para a gráfica, e o livro de capa dura chega prontinho na casa de vocês!" (03/12, do fundador: aqui se vende como é, sem detalhe contratual) | BookCover vinho "Caminhos que percorri" (só do tablet para cima) |
 
 ## 5. A voz em cada página (#livro, alvo do link "O livro" do cabeçalho)
 - Fundo papel (um degrau mais claro que o polen).
@@ -170,7 +170,7 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - H2: "Edição de Natal 2026"
 
 À esquerda, o **colofão** (folha papel, recortada como as outras peças, sem linhas e sem caixa colorida), enxuto:
-- "12x de R$ 38,92" no tamanho display (parcela de `PRECO_LIVRO` / `PARCELAS_MAX`); abaixo, "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."
+- (03/12) "R$ 467" no tamanho display; abaixo, "no Pix, ou em até 3x de R$ 155,67 sem juros no cartão. Em até 12x, com os juros da maquininha. Frete à parte." (`PARCELAS_SEM_JUROS`, `PARCELAS_MAX`)
 - Logo abaixo, em tamanho pequeno (22/11): "Entre três irmãos, fica em cerca de R$ 156 para cada um." (`PRECO_LIVRO` / 3, arredondado)
 - (2/11) Sem linha de exemplares extras: quem pedir recebe o contato da gráfica e encomenda direto, sem cobrança da Ecoa.
 - (24/11) Sem escassez e sem prazo: "Só 10 vagas nesta edição…" e "São poucas porque…" saíram a pedido do fundador.
@@ -178,12 +178,12 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 
 
 **Colofão (03/12, versão atual: preço de Natal).** No desktop, a folha ocupa 8 colunas e o formulário 4, sem sticky: tudo cabe numa tela de 1440×900. Na folha:
-- Em cima, o preço em parcelas ("12x de R$ 38,92" e "sem juros no cartão, ou R$ 467 no Pix. Frete à parte."). Ao lado (desktop) ou logo abaixo: "Desconto de Natal" (destaque, peso 500) · "Entre três irmãos, fica em cerca de R$ 13 por mês para cada um." (pequeno, `--tinta-2`).
+- Em cima, o preço à vista ("R$ 467") e as condições do cartão: até 3x sem juros; até 12x com os juros da maquininha (o 12x sem juros saiu em 03/12). Ao lado (desktop) ou logo abaixo: "Desconto de Natal" (destaque, peso 500) · "Entre três irmãos, fica em cerca de R$ 156 para cada um." (pequeno, `--tinta-2`).
 - (03/12) Sem preço de antes nem de depois: a página só diz que o valor tem desconto de Natal. Nada de riscado nem "de R$ X por R$ Y".
 - Embaixo, o que o valor cobre em três tempos (três colunas no desktop, empilhados no resto), cada um com título no tamanho de destaque:
-  - **"No começo"**: "Vocês escolhem as perguntas, ou usam as nossas." · "Um cartão em PDF para dar a notícia e as boas-vindas a quem conta." · "Até 30 dias para desistir, com devolução integral, se o livro ainda não foi impresso." (a garantia, em peso 500)
-  - **"Por até um ano"** (`PRAZO_PARA_CONTAR`): "As perguntas no WhatsApp, no ritmo de quem conta." · "Cada história editada por uma pessoa, sem perder o jeito de falar." · "Um grupo só da família, onde cada história chega no mesmo dia." · "As mensagens secretas da família, cada uma numa página, com QR code." · "Vocês decidem quando fechar o livro."
-  - **"No fim"**: "O livro de capa dura A5 vertical, com até 80 páginas coloridas em papel couché fosco: de 10 a 20 histórias, com fotos e um QR code que toca a voz." · "A versão digital do livro e os áudios originais ficam com vocês."
+  - **"No começo"**: "Vocês escolhem as perguntas, ou usam as nossas." · "Até 30 dias para desistir, com devolução integral, se o livro ainda não foi impresso." (a garantia, em peso 500)
+  - **"Por até um ano"** (`PRAZO_PARA_CONTAR`): "As perguntas no WhatsApp, no ritmo de quem conta." · "O livro vai tomando forma com as histórias narradas e editadas numa qualidade superior, junto com o áudio real no QR code." · "Um grupo só da família, onde cada história chega no mesmo dia." · "As mensagens secretas da família, cada uma numa página, com QR code." · "Vocês decidem quando fechar o livro."
+  - **"No fim"**: "O livro de capa dura A5 vertical, com páginas coloridas em papel couché fosco, fotos e um QR code que toca a voz." (o limite de 80 páginas e "de 10 a 20 histórias" ficam nos Termos e nas perguntas frequentes) · "A versão digital do livro e os áudios originais ficam com vocês."
 
 À direita, o formulário:
 - Título (2/11): "Vamos conversar"
@@ -205,14 +205,14 @@ Ordem: as objeções mais fortes primeiro (pagamento, desistência, depois do pr
 
 | Aba | Pergunta | Resposta |
 |---|---|---|
-| Pagamento | Quando e como eu pago? | Você paga para começar, de uma vez: no Pix, ou no cartão em até 12x sem juros. Depois de pagar, tem até 30 dias para desistir, por qualquer motivo, com devolução integral, se o livro ainda não foi para a impressão. A partir do pagamento, vocês têm até um ano para contar as histórias. |
+| Pagamento | Quando e como eu pago? | Você paga para começar, de uma vez: no Pix, ou no cartão em até 3x sem juros ou em até 12x com os juros da maquininha. Depois de pagar, tem até 30 dias para desistir, por qualquer motivo, com devolução integral, se o livro ainda não foi para a impressão. A partir do pagamento, vocês têm até um ano para contar as histórias. |
 | Desistência | E se a pessoa não quiser participar, ou parar no meio? | Se ela não quiser participar, vocês podem desistir em até 30 dias do pagamento, com devolução integral. Se parar no meio depois disso, o livro sai com as histórias já gravadas. Se preferir não imprimir, você recebe o livro em PDF, com os áudios, e devolvemos R$ 149 (`DEVOLUCAO_SEM_IMPRESSAO`). |
 | Depois do prazo (3/12) | O que acontece depois de um ano? (`PRAZO_PARA_CONTAR`) | Um ano depois do pagamento, as perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até um ano e três meses (`PRAZO_IMPRESSAO_INCLUSA`) depois do pagamento. Depois disso, ainda dá para imprimir: vocês pagam só a diferença do novo orçamento da gráfica. Se quiserem voltar a contar, dá para reabrir o livro por mais um ano, pelo preço em vigor na época. |
 | Tempo | Quanto tempo leva por dia? | Alguns minutos. Cada áudio costuma ter entre 2 e 5 minutos, e dá para responder quando quiser. |
-| WhatsApp | Quem conta as histórias precisa saber mexer no celular? | Se manda áudio no WhatsApp, já sabe tudo o que precisa. Se preferir, também é possível gravar por uma ligação. |
-| O presente | Como a pessoa fica sabendo do presente? | Quem dá a notícia é você, do seu jeito. Mandamos um cartão em PDF com o nome de quem vai contar, para você imprimir ou mostrar no dia (`scripts/cartao-presente.mjs`). Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa. |
+| WhatsApp | Quem conta as histórias precisa saber mexer no celular? | Se manda áudio no WhatsApp, já sabe tudo o que precisa. |
+| O presente | Como a pessoa fica sabendo do presente? | Quem dá a notícia é você, do seu jeito. Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa. |
 | Seu trabalho | Vai dar trabalho para mim? | Não. Você escolhe as perguntas (ou deixa com a gente) e envia algumas fotos. Do resto cuidamos nós, inclusive das mensagens da família: você nos passa os contatos, e os convites e os lembretes ficam com a gente. |
-| Edição | Quem edita as histórias? Fica fiel ao que foi contado? | Uma pessoa ouve e edita cada história, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse. A família lê tudo e pode pedir ajustes antes da impressão. O preço cobre até 80 páginas (`PAGINAS_LIVRO`); se passar disso, as páginas a mais são orçadas com a gráfica e somadas antes de imprimir. |
+| Edição | Quem edita as histórias? Fica fiel ao que foi contado? | Uma pessoa ouve e edita cada história, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse. A família lê tudo e pode pedir ajustes antes da impressão. O preço cobre até 80 páginas (`PAGINAS_LIVRO`), o que costuma dar de 10 a 20 histórias; se passar disso, as páginas a mais são orçadas com a gráfica e somadas antes de imprimir. |
 | Frete | Entregam em todo o Brasil? O frete está incluso? | Entregamos em todo o Brasil. O frete é à parte e calculado para o seu CEP. |
 | Os áudios | Com quem ficam os áudios? E os QR codes? | Os áudios originais são da família desde o primeiro dia. Usamos só para produzir o livro e guardamos enquanto a família quiser, para os QR codes continuarem tocando. |
 

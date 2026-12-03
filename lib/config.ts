@@ -11,6 +11,8 @@ export const PRECO_LIVRO = 467; // exibir em parcelas: "12x de R$ 38,92"; o tota
 export const PRAZO_DEVOLUCAO_DIAS = 30;
 // Devolvido quando quem conta para no meio e a família prefere o livro em PDF, sem impressão
 export const DEVOLUCAO_SEM_IMPRESSAO = 149;
+// Cartão: até 3x sem juros; até 12x com os juros da maquininha (o valor da parcela de 12x depende da taxa)
+export const PARCELAS_SEM_JUROS = 3;
 export const PARCELAS_MAX = 12;
 // Ficha da gráfica (24/11): capa dura vertical A5, capa 4x0 com laminação fosca na frente,
 // miolo de 80 páginas 4x4 em couché fosco 115 g. Os desenhos de livro tiram a proporção daqui.
@@ -127,10 +129,10 @@ export function formatarPreco(valor: number = PRECO_LIVRO): string {
   return `R$ ${valor.toLocaleString("pt-BR")}`;
 }
 
-/** 467 / 12 → "R$ 38,92" (parcelas sem juros) */
+/** 467 / 3 → "R$ 155,67" (parcelas sem juros) */
 export function formatarParcela(
   valor: number = PRECO_LIVRO,
-  parcelas: number = PARCELAS_MAX,
+  parcelas: number = PARCELAS_SEM_JUROS,
 ): string {
   return (valor / parcelas).toLocaleString("pt-BR", {
     style: "currency",
