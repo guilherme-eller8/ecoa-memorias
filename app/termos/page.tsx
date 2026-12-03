@@ -55,9 +55,10 @@ export default function Termos() {
       <Bloco titulo="O que fazemos">
         <p>
           Fazemos livros de capa dura com histórias de vida contadas por áudio
-          no WhatsApp. Uma pessoa da nossa equipe ouve e edita cada história. O
-          livro reúne as histórias, fotos, mensagens da família e QR codes que
-          tocam as vozes.
+          no WhatsApp. Cada história é escrita a partir do áudio, com a ajuda de
+          ferramentas automáticas de transcrição e de escrita, e a família lê
+          tudo e pode pedir ajustes antes da impressão. O livro reúne as
+          histórias, fotos, mensagens da família e QR codes que tocam as vozes.
         </p>
         <p>
           O livro registra memórias do jeito que foram contadas. Não é uma

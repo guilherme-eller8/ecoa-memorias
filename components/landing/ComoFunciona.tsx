@@ -56,7 +56,7 @@ const MOMENTOS: Momento[] = [
     largura: "max-w-[340px] md:max-w-[600px]",
     titulo: "Cada história vira uma página.",
     texto:
-      "O áudio chega no mesmo dia ao grupo da família. Depois, volta editado por uma pessoa: a história inteira, com foto e o QR code que toca a voz.",
+      "O áudio chega no mesmo dia ao grupo da família. Depois, volta como página do livro: a história inteira, com foto e o QR code que toca a voz.",
     respiro: "lg:h-8",
     visual: (
       <PaginaSolta

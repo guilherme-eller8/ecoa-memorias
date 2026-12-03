@@ -66,8 +66,8 @@ const FICHAS: Ficha[] = [
   },
   {
     aba: "Edição",
-    pergunta: "Quem edita as histórias? Fica fiel ao que foi contado?",
-    resposta: `Uma pessoa ouve e edita cada história, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse. A família lê tudo e pode pedir ajustes antes da impressão. O preço cobre até ${PAGINAS_LIVRO} páginas, o que costuma dar de 10 a 20 histórias; se passar disso, as páginas a mais são orçadas com a gráfica e somadas antes de imprimir.`,
+    pergunta: "A história fica fiel ao que foi contado?",
+    resposta: `Fica. Cada história é escrita a partir do áudio, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse, e o que faltar vira pergunta para a próxima conversa. A família lê tudo e pode pedir ajustes antes da impressão. O preço cobre até ${PAGINAS_LIVRO} páginas, o que costuma dar de 10 a 20 histórias; se passar disso, as páginas a mais são orçadas com a gráfica e somadas antes de imprimir.`,
   },
   {
     aba: "Frete",

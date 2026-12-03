@@ -150,7 +150,7 @@ Leia a tabela "House rules" em `.claude/skills/design-taste-frontend/SKILL.md`. 
 - Palavras: "transforme", "eternize", "inesquecível", "momentos únicos", "descubra", "revolucione", "incrível", "mágico", "jornada", "experiência".
 - "Não é só X, é Y"; trios rítmicos em todo parágrafo; mais de 3 travessões na página.
 - Depoimentos, números de clientes, avaliações, selos ou logos de imprensa inventados.
-- Qualquer menção a IA, transcrição automática ou tecnologia.
+- Qualquer menção a IA, transcrição automática ou tecnologia na página. Exceção obrigatória: Termos e Privacidade dizem que a escrita usa ferramentas automáticas e que há operadores que transcrevem os áudios (LGPD).
 
 ### Obrigatório
 - Tipografia grande como protagonista, conteúdo completo em cada seção.

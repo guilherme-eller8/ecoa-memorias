@@ -73,8 +73,33 @@
   line-height: 1.42;
 }
 
-.foto {
-  width: 76%;
+.figura {
+  width: 84%;
+  margin: 0;
+  /* Sobe um pouco: embaixo da foto fica o celular que toca a voz */
+  margin-bottom: 14cqi;
+}
+
+.legenda {
+  margin-top: 1.6cqi;
+  font-family: var(--font-italico);
+  font-style: italic;
+  font-size: max(13px, 1.5cqi);
+  line-height: 1.3;
+}
+
+/* Capítulo: o texto ocupa o que sobra da folha e para numa linha inteira, como num livro em que a
+   história continua na página seguinte. Sem round(), corta onde der (o texto segue no DOM inteiro). */
+.corrido {
+  display: grid;
+  grid-template-rows: auto auto auto minmax(0, 1fr);
+}
+
+.corrido .texto {
+  min-height: 0;
+  overflow: hidden;
+  height: 100%;
+  height: round(down, 100%, 1lh);
 }
 
 /* Sem foto, a página da esquerda abre o capítulo com a pergunta que o originou */
@@ -162,7 +187,8 @@
 
 /* No celular a folha esquerda fica quase toda fora da tela: a pergunta não aparece cortada */
 @media (max-width: 767px) {
-  .pergunta {
+  .pergunta,
+  .figura {
     visibility: hidden;
   }
 }
