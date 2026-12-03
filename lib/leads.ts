@@ -38,6 +38,7 @@ export const MENSAGEM_CONVERSA = `Olá! Quero saber mais sobre o livro da ${MARC
 /** Uma mensagem por posição do botão de interesse (CTA_TEXTO): diz de onde veio o lead. */
 export const MENSAGENS_INTERESSE = {
   hero: "Oi! Vi o site da Ecoa e quero começar o livro.",
+  preco: "Oi! Quero começar o livro da Ecoa. Como faço o pagamento?",
   final: "Oi! Quero começar o livro da Ecoa. Pode me contar mais?",
 } as const;
 

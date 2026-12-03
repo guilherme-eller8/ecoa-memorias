@@ -14,9 +14,14 @@ export function CliquesCta() {
       const alvo = (e.target as Element | null)?.closest<HTMLElement>(
         "[data-cta]",
       );
-      // Botões de interesse (CTA_TEXTO: hero, preco, final) têm evento próprio
+      // Botões de interesse (CTA_TEXTO: hero, preco, final) têm evento próprio, com o destino
+      // (preco, checkout ou whatsapp): é o funil até o pagamento
       const posicao = alvo?.dataset.posicao;
-      if (posicao) return track("cta_interesse", { posicao });
+      if (posicao)
+        return track("cta_interesse", {
+          posicao,
+          destino: alvo?.dataset.destino ?? "",
+        });
       const cta = alvo?.dataset.cta;
       if (cta) track("cta_clicado", { cta });
     };

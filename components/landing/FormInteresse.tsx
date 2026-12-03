@@ -3,7 +3,6 @@
 import { track } from "@vercel/analytics";
 import { useId, useRef, useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/Button";
-import { CTA_TEXTO } from "@/lib/config";
 import { mascararWhatsApp, submitLead } from "@/lib/leads";
 
 // O zod só chega quando alguém começa a preencher: fora do bundle da primeira tela
@@ -123,7 +122,7 @@ export function FormInteresse() {
       className="relative"
     >
       <h3 id={`${id}-titulo`} className="text-destaque">
-        Vamos conversar
+        Prefere conversar antes?
       </h3>
 
       <div className="mt-6">
@@ -219,7 +218,7 @@ export function FormInteresse() {
         data-cta="formulario"
         disabled={estado.fase === "enviando"}
       >
-        {CTA_TEXTO}
+        Quero conversar
       </Button>
       <p className="text-pequeno mt-4 max-w-[44ch]">
         Nada é cobrado agora. Falamos com você só pelo WhatsApp.

@@ -104,7 +104,7 @@ Duas colunas no desktop: título e texto à esquerda, a capa à direita já na a
 
 - H1 (22/11, aprovado): "O livro do seu pai, na voz dele." Quebra depois da vírgula (2 linhas em 390 e 1440). A pessoa e o pronome trocam juntos: do seu pai / dele, da sua mãe / dela, do seu avô / dele, da sua avó / dela, do seu tio / dele, da sua tia / dela (a cada 2,2 s, duas voltas, para em "do seu pai"; as opções ficam empilhadas na mesma célula, então nada reflui; leitor de tela ouve a lista inteira; sem JS fica "do seu pai, na voz dele."; com movimento reduzido, só o esmaecer). Antes: "As histórias da sua família num livro, com fotos e a voz de quem viveu."
 - Frase de apoio (24/11, aprovado): "Quem conta só responde por áudio no WhatsApp, sem instalar nada. As histórias, as fotos e a voz viram um livro de capa dura." (A troca da pessoa fica no título.)
-- Botão (24/11): "Quero começar" (`CTA_TEXTO`) → wa.me em nova aba com "Oi! Vi o site da Ecoa e quero começar o livro."
+- Botão (24/11): "Quero começar" (`CTA_TEXTO`) → (03/12) rola até o preço (#interesse): ninguém cai no pagamento sem ter visto o valor. O botão do colofão e o do fecho levam ao checkout.
 - Fatos (24/11), numa linha só em tamanho pequeno abaixo do botão (no celular, um por linha, sem o ponto): "Tudo pelo WhatsApp · Até um ano para contar" (03/12: saiu a primeira página grátis; tudo começa no pagamento). Sem prazo de inscrição. O preço fica só no colofão (seção 8).
 - Visual: LiveCover grande, entreaberta, com o áudio de WhatsApp encostado. Fundo polen liso, com o grão de papel. Sem gradiente.
 
@@ -170,29 +170,29 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - H2: "Edição de Natal 2026"
 
 À esquerda, o **colofão** (folha papel, recortada como as outras peças, sem linhas e sem caixa colorida), enxuto:
-- (03/12) "R$ 467" no tamanho display; abaixo, "no Pix, ou em até 3x de R$ 155,67 sem juros no cartão. Em até 12x, com os juros da maquininha. Frete à parte." (`PARCELAS_SEM_JUROS`, `PARCELAS_MAX`)
-- Logo abaixo, em tamanho pequeno (22/11): "Entre três irmãos, fica em cerca de R$ 156 para cada um." (`PRECO_LIVRO` / 3, arredondado)
+- (03/12, à tarde) "R$ 38,92 por mês" no tamanho display ("por mês" no tamanho de destaque; `PRECO_LIVRO` / `MESES_DO_PLANO`); logo abaixo, em destaque peso 500, "No plano de um ano: R$ 467, cobrados de uma vez."; depois, "No Pix, ou em até 3x de R$ 155,67 sem juros no cartão. Em até 12x, com os juros da maquininha. Frete à parte." O mensal é referência, não parcela: nunca "12x de R$ 38,92", porque 12x tem juros.
+- (03/12, à tarde) Saíram "Desconto de Natal" e "Entre três irmãos…".
 - (2/11) Sem linha de exemplares extras: quem pedir recebe o contato da gráfica e encomenda direto, sem cobrança da Ecoa.
 - (24/11) Sem escassez e sem prazo: "Só 10 vagas nesta edição…" e "São poucas porque…" saíram a pedido do fundador.
 - (03/12) A garantia da primeira página grátis saiu: o pagamento vem antes de tudo. A garantia agora é a devolução integral em até 30 dias do pagamento, se o livro ainda não foi impresso (`PRAZO_DEVOLUCAO_DIAS`).
 
 
 **Colofão (03/12, versão atual: preço de Natal).** No desktop, a folha ocupa 8 colunas e o formulário 4, sem sticky: tudo cabe numa tela de 1440×900. Na folha:
-- Em cima, o preço à vista ("R$ 467") e as condições do cartão: até 3x sem juros; até 12x com os juros da maquininha (o 12x sem juros saiu em 03/12). Ao lado (desktop) ou logo abaixo: "Desconto de Natal" (destaque, peso 500) · "Entre três irmãos, fica em cerca de R$ 156 para cada um." (pequeno, `--tinta-2`).
-- (03/12) Sem preço de antes nem de depois: a página só diz que o valor tem desconto de Natal. Nada de riscado nem "de R$ X por R$ Y".
+- Em cima, o equivalente por mês, o total do plano e as condições do cartão (ver acima). Ao lado (desktop) ou logo abaixo: o botão "Quero começar" (`CTA_TEXTO`, posição `preco`), que abre o checkout (`CHECKOUT_URL`) na mesma aba; sem checkout configurado, abre o WhatsApp com "Oi! Quero começar o livro da Ecoa. Como faço o pagamento?". Embaixo do botão, pequeno em `--tinta-2`: "Depois do pagamento, falamos com você pelo WhatsApp para escolher as perguntas."
+- Sem preço de antes nem de depois. Nada de riscado nem "de R$ X por R$ Y".
 - Embaixo, o que o valor cobre em três tempos (três colunas no desktop, empilhados no resto), cada um com título no tamanho de destaque:
   - **"No começo"**: "Vocês escolhem as perguntas, ou usam as nossas." · "Até 30 dias para desistir, com devolução integral, se o livro ainda não foi impresso." (a garantia, em peso 500)
   - **"Por até um ano"** (`PRAZO_PARA_CONTAR`): "As perguntas no WhatsApp, no ritmo de quem conta." · "O livro vai tomando forma com as histórias narradas e editadas numa qualidade superior, junto com o áudio real no QR code." · "Um grupo só da família, onde cada história chega no mesmo dia." · "As mensagens secretas da família, cada uma numa página, com QR code." · "Vocês decidem quando fechar o livro."
   - **"No fim"**: "O livro de capa dura A5 vertical, com páginas coloridas em papel couché fosco, fotos e um QR code que toca a voz." (o limite de 80 páginas e "de 10 a 20 histórias" ficam nos Termos e nas perguntas frequentes) · "A versão digital do livro e os áudios originais ficam com vocês."
 
 À direita, o formulário:
-- Título (2/11): "Vamos conversar"
+- Título (03/12): "Prefere conversar antes?" (o pagamento é o botão do colofão; o formulário é o caminho de quem quer falar primeiro)
 - Campos:
   - "Seu nome"
   - "Seu WhatsApp" (máscara brasileira)
   - Caixa de aceite obrigatória (2/11): "Li e aceito os Termos de Uso e a Política de Privacidade." (links para /termos e /privacidade em nova aba). Erro: "Para continuar, aceite os Termos e a Política de Privacidade." O lead grava a versão dos Termos (`TERMOS_VERSAO`) e a hora do aceite.
   - Honeypot invisível contra spam.
-- Botão (24/11): "Quero começar" (`CTA_TEXTO`)
+- Botão (03/12): "Quero conversar" (não é `CTA_TEXTO`: este não leva ao pagamento)
 - Microcopy (2/11): "Nada é cobrado agora. Falamos com você só pelo WhatsApp." (03/12)
 - Sucesso: o formulário é substituído por "Recebemos. Em breve falamos com você pelo WhatsApp." e um link secundário "Prefere falar agora? Abrir WhatsApp" (wa.me com a mensagem pré-preenchida abaixo).
 - Mensagem wa.me: "Olá! Quero começar o livro da Ecoa Memórias. Meu nome é [nome]."

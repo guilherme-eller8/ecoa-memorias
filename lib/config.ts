@@ -4,9 +4,11 @@ export const EDICAO = "natal-2026";
 export const LIVROS_NA_EDICAO = 10;
 // O texto de todo botão de interesse (hero, formulário, fecho): diz o próximo passo
 export const CTA_TEXTO = "Quero começar";
-// Preço com desconto de Natal. Pago antes de começar (não há etapa grátis). A página não promete preço
-// para depois do Natal: só diz que este tem desconto de Natal.
-export const PRECO_LIVRO = 467; // exibir em parcelas: "12x de R$ 38,92"; o total vem menor
+// Preço do plano de um ano. Pago de uma vez, antes de começar (não há etapa grátis nem assinatura mensal).
+// A página mostra o equivalente por mês ("R$ 38,92 por mês") só como referência, com o total cobrado
+// logo abaixo; nunca como "12x de R$ 38,92", porque o cartão em 12x tem juros.
+export const PRECO_LIVRO = 467;
+export const MESES_DO_PLANO = 12;
 // Devolução integral por qualquer motivo, contada do pagamento, desde que o livro não tenha ido para a impressão
 export const PRAZO_DEVOLUCAO_DIAS = 30;
 // Devolvido quando quem conta para no meio e a família prefere o livro em PDF, sem impressão
@@ -27,6 +29,9 @@ export const CIDADE = "Belo Horizonte";
 export const RESPONSAVEL = "Guilherme Rocha Eller Miranda";
 // Como o fundador assina a seção dos livros dos avós (nome curto, em itálico)
 export const ASSINATURA_FUNDADOR = "Guilherme Eller";
+// Link de pagamento (Pix e cartão) do provedor escolhido. É o destino dos botões de interesse do colofão
+// e do fecho. Vazio: os botões caem no WhatsApp com a mensagem pronta, e o fechamento é manual.
+export const CHECKOUT_URL = "";
 export const LINKEDIN_URL =
   "https://www.linkedin.com/in/guilherme-eller-940ab583/";
 
@@ -42,6 +47,7 @@ export const SITE_URL =
 // Enquanto o dado real não chega, o placeholder não aparece na página (nem link quebrado, nem CNPJ falso)
 export const WHATSAPP_PRONTO = /^55\d{10,11}$/.test(WHATSAPP_NUMERO);
 export const CNPJ_PRONTO = !CNPJ.startsWith("00.000.000");
+export const CHECKOUT_PRONTO = /^https:\/\/\S+$/.test(CHECKOUT_URL);
 // Depois do "gostei": até um ano para contar, no ritmo de quem conta. A família decide quando fechar
 // e imprimir. Sem renovação automática.
 export const PRAZO_PARA_CONTAR = "um ano"; // exibir como "até um ano"; contado do pagamento
@@ -129,7 +135,7 @@ export function formatarPreco(valor: number = PRECO_LIVRO): string {
   return `R$ ${valor.toLocaleString("pt-BR")}`;
 }
 
-/** 467 / 3 → "R$ 155,67" (parcelas sem juros) */
+/** 467 / 3 → "R$ 155,67" (parcelas sem juros); 467 / 12 → "R$ 38,92" (o equivalente por mês) */
 export function formatarParcela(
   valor: number = PRECO_LIVRO,
   parcelas: number = PARCELAS_SEM_JUROS,

@@ -62,7 +62,7 @@ export function Rodape() {
               {MARCA}
               {CNPJ_PRONTO && ` · CNPJ ${CNPJ}`}
             </p>
-            {/* Quem está por trás: quem paga por Pix, sem checkout, quer saber com quem fala */}
+            {/* Quem está por trás: quem paga por um link de pagamento quer saber com quem fala */}
             <p>
               Feito por{" "}
               <Button

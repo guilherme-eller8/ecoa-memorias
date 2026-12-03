@@ -9,13 +9,16 @@ import {
 import { Section } from "@/components/ui/Section";
 import {
   DEVOLUCAO_SEM_IMPRESSAO,
+  formatarParcela,
   formatarPreco,
+  MESES_DO_PLANO,
   PAGINAS_LIVRO,
   PARCELAS_MAX,
   PARCELAS_SEM_JUROS,
   PRAZO_DEVOLUCAO_DIAS,
   PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
+  PRECO_LIVRO,
 } from "@/lib/config";
 import s from "./Fichas.module.css";
 
@@ -26,7 +29,7 @@ const FICHAS: Ficha[] = [
   {
     aba: "Pagamento",
     pergunta: "Quando e como eu pago?",
-    resposta: `Você paga para começar, de uma vez: no Pix, ou no cartão em até ${PARCELAS_SEM_JUROS}x sem juros ou em até ${PARCELAS_MAX}x com os juros da maquininha. Depois de pagar, tem até ${PRAZO_DEVOLUCAO_DIAS} dias para desistir, por qualquer motivo, com devolução integral, se o livro ainda não foi para a impressão. A partir do pagamento, vocês têm até ${PRAZO_PARA_CONTAR} para contar as histórias.`,
+    resposta: `Você paga para começar, de uma vez, o plano de ${PRAZO_PARA_CONTAR} (dá ${formatarParcela(PRECO_LIVRO, MESES_DO_PLANO)} por mês, mas não é mensalidade): no Pix, ou no cartão em até ${PARCELAS_SEM_JUROS}x sem juros ou em até ${PARCELAS_MAX}x com os juros da maquininha. Depois de pagar, tem até ${PRAZO_DEVOLUCAO_DIAS} dias para desistir, por qualquer motivo, com devolução integral, se o livro ainda não foi para a impressão. A partir do pagamento, vocês têm até ${PRAZO_PARA_CONTAR} para contar as histórias.`,
   },
   {
     aba: "Desistência",

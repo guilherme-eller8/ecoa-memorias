@@ -11,12 +11,14 @@ import {
   formatarPreco,
   LIVROS_NA_EDICAO,
   MARCA,
+  MESES_DO_PLANO,
   PAGINAS_LIVRO,
   PARCELAS_MAX,
   PARCELAS_SEM_JUROS,
   PRAZO_DEVOLUCAO_DIAS,
   PRAZO_IMPRESSAO_INCLUSA,
   PRAZO_PARA_CONTAR,
+  PRECO_LIVRO,
   RESPONSAVEL,
   TERMOS_VERSAO,
   WHATSAPP_PRONTO,
@@ -102,8 +104,11 @@ export default function Termos() {
           o livro: passamos o contato, e a {MARCA} não cobra nada por isso.
         </p>
         <p>
-          O pagamento é feito de uma vez, antes do começo. Este valor já tem o
-          desconto de Natal.
+          O pagamento é feito de uma vez, antes do começo, e vale pelo plano de{" "}
+          {PRAZO_PARA_CONTAR}. O site mostra também esse valor dividido por{" "}
+          {MESES_DO_PLANO} meses ({formatarParcela(PRECO_LIVRO, MESES_DO_PLANO)}{" "}
+          por mês) só como referência: não é uma mensalidade nem uma parcela, e
+          não há assinatura nem renovação automática.
         </p>
       </Bloco>
 
