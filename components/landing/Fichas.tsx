@@ -56,7 +56,7 @@ const FICHAS: Ficha[] = [
     aba: "O presente",
     pergunta: "Como a pessoa fica sabendo do presente?",
     resposta:
-      "Quem dá a notícia é você, do seu jeito. Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa.",
+      "Quem dá a notícia é você, do seu jeito. Se quiser algo para entregar no dia, mandamos um cartão em PDF, com a capa do livro e um bilhete, para imprimir ou mostrar no celular. O livro vai sendo feito ao longo do ano, com as histórias que a pessoa contar. Depois da notícia, enviamos uma mensagem de boas-vindas e começamos quando ela disser que topa.",
   },
   {
     aba: "Seu trabalho",
@@ -73,13 +73,13 @@ const FICHAS: Ficha[] = [
     aba: "Frete",
     pergunta: "Entregam em todo o Brasil? O frete está incluso?",
     resposta:
-      "Entregamos em todo o Brasil. O frete é à parte e calculado para o seu CEP.",
+      "Entregamos em todo o Brasil. O frete é à parte e pago só no envio do livro, pelo valor da entrega para o seu CEP. Avisamos o valor antes de enviar.",
   },
   {
     aba: "Os áudios",
     pergunta: "Com quem ficam os áudios? E os QR codes?",
     resposta:
-      "Os áudios originais são da família desde o primeiro dia. Usamos só para produzir o livro e guardamos enquanto a família quiser, para os QR codes continuarem tocando.",
+      "Os áudios originais são da família desde o primeiro dia, e vocês recebem os arquivos. Usamos só para produzir o livro. Os QR codes não expiram: guardamos os áudios sem prazo, até a família pedir para apagar.",
   },
 ];
 

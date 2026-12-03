@@ -21,7 +21,8 @@ export const PARCELAS_MAX = 12;
 export const FORMATO_LIVRO = "14,8 × 21 cm"; // A5 vertical
 export const FORMATO_NOME = "A5 vertical";
 export const PAGINAS_LIVRO = 80;
-export const PAPEL_LIVRO = "papel couché fosco"; // CF 115 g
+export const PAPEL_LIVRO = "papel couché fosco";
+export const GRAMATURA_MIOLO = "115 g";
 export const WHATSAPP_NUMERO = "5531971454494";
 export const EMAIL_CONTATO = "contato@ecoa-memorias.com.br"; // placeholder: a caixa ainda não existe
 export const CNPJ = "00.000.000/0001-00"; // placeholder
@@ -29,8 +30,8 @@ export const CIDADE = "Belo Horizonte";
 export const RESPONSAVEL = "Guilherme Rocha Eller Miranda";
 // Como o fundador assina a seção dos livros dos avós (nome curto, em itálico)
 export const ASSINATURA_FUNDADOR = "Guilherme Eller";
-// Link de pagamento (Pix e cartão) do provedor escolhido. É o destino dos botões de interesse do colofão
-// e do fecho. Vazio: os botões caem no WhatsApp com a mensagem pronta, e o fechamento é manual.
+// Link de pagamento do Asaas (Pix e cartão), no formato https://www.asaas.com/c/xxxxxxxx. É o destino dos
+// botões de interesse do colofão e do fecho. Vazio: os botões caem no WhatsApp com a mensagem pronta.
 export const CHECKOUT_URL = "";
 export const LINKEDIN_URL =
   "https://www.linkedin.com/in/guilherme-eller-940ab583/";
@@ -80,6 +81,11 @@ export const IMAGES = {
 export type ImagemChave = keyof typeof IMAGES;
 
 // Loop mudo da faixa da surpresa (ilustrativo; a foto de mesmo nome é o pôster)
+// Áudios reais. O da seção "A voz": trechos da gravação do Marcelo, os mesmos que a página transcreve.
+export const AUDIOS = {
+  marcelo: { src: "/audio/marcelo-1980.mp3", duracao: "0:27" },
+} as const;
+
 export const VIDEOS = {
   surpresa: "/video/surpresa.mp4",
 } as const;

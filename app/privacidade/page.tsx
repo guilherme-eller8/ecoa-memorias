@@ -28,11 +28,11 @@ export default function Privacidade() {
       <Bloco titulo="Que dados coletamos">
         <p>
           Quando você demonstra interesse: o seu nome, o seu WhatsApp e o
-          registro de que você aceitou os Termos de Uso e esta política (a data
-          e a versão). Guardamos também a origem da visita (por exemplo, de qual
-          anúncio você veio) e uma assinatura do seu endereço de rede, que não
-          permite saber qual é o endereço, usada só para barrar envios
-          automáticos.
+          registro de que você enviou o formulário com o aviso dos Termos de Uso
+          e desta política (a data e a versão). Guardamos também a origem da
+          visita (por exemplo, de qual anúncio você veio) e uma assinatura do
+          seu endereço de rede, que não permite saber qual é o endereço, usada
+          só para barrar envios automáticos.
         </p>
         <p>
           Depois da compra: os dados de quem compra (nome, contato e os
@@ -79,7 +79,7 @@ export default function Privacidade() {
         <p>
           Áudios, fotos e mensagens: a família recebe os originais, que são dela
           para sempre. Da nossa cópia, guardamos só os áudios que tocam nos QR
-          codes do livro, enquanto a família quiser. Se pedir para apagar,
+          codes do livro, sem prazo, até a família pedir para apagar. Se pedir,
           apagamos, e os QR codes param de tocar. Todo o resto é apagado 90 dias
           depois da entrega.
         </p>

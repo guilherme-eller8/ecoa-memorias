@@ -3,22 +3,24 @@ import { OpenBookSpread } from "@/components/ui/OpenBookSpread";
 import { PhoneAudioPlayer } from "@/components/ui/PhoneAudioPlayer";
 import { QrCode } from "@/components/ui/QrCode";
 import { Section } from "@/components/ui/Section";
-import { IMAGES } from "@/lib/config";
+import { AUDIOS, SITE_URL } from "@/lib/config";
 import { existeEmPublic } from "@/lib/imagens";
 
-const AMOSTRA = "/audio/amostra.mp3";
-
+// A página e a voz são de verdade: a história do Marcelo, como saiu no livro dele (o primeiro e o último
+// parágrafos; o do meio fica de fora para o celular não cobrir o fecho), e trechos da gravação original.
 const PARAGRAFOS = [
-  "A casa ficava no fim da Rua Bahia, depois da venda do seu Antônio. Tinha um quintal comprido, com uma mangueira que dava sombra para a rua inteira.",
-  "Minha mãe acordava antes de todo mundo. O cheiro do café chegava no quarto antes dela, e era assim que a gente sabia que o dia tinha começado.",
-  "Quando chovia, a gente juntava as bacias embaixo das goteiras e ficava ouvindo a música que elas faziam. Eu tinha nove anos e achava que aquela casa era o mundo inteiro.",
+  "Cheguei em Belo Horizonte no início de janeiro de 1980. O objetivo naquele ano era fazer o terceiro ano científico no Colégio Pitágoras, na Rua Timbiras. Graças a Deus, conseguimos uma vaga na pensão da dona Célia, uma pensão grande, também na Rua Timbiras, a poucos quarteirões do colégio.",
+  "Até hoje tenho amigos daquela turma. Foi um ano muito abençoado e muito proveitoso, graças a Deus.",
 ];
+
+const TITULO = "Um ano muito abençoado em Belo Horizonte";
 
 const ordem = (n: number) => ({ "--ordem": n }) as CSSProperties;
 
 // Uma página dupla do livro, com o celular tocando a voz do capítulo. O título fala com quem compra.
 export function AVoz() {
-  const src = existeEmPublic(AMOSTRA) ? AMOSTRA : undefined;
+  const audio = AUDIOS.marcelo;
+  const src = existeEmPublic(audio.src) ? audio.src : undefined;
 
   return (
     <Section
@@ -29,18 +31,26 @@ export function AVoz() {
       className="overflow-x-clip"
       titleClassName="xl:col-span-5 xl:row-start-1"
     >
-      <p
-        className="col-span-12 mt-6 max-w-[40ch] md:mt-8 xl:col-span-5 xl:row-start-2 xl:self-start"
+      <div
+        className="col-span-12 mt-6 md:mt-8 xl:col-span-5 xl:row-start-2 xl:self-start"
         data-entra
         style={ordem(1)}
       >
-        Cada capítulo traz um QR code. Basta apontar o celular para ouvir a
-        história contada por quem viveu, com o riso, as pausas e o sotaque de
-        sempre.
-      </p>
+        <p className="max-w-[40ch]">
+          Cada capítulo traz um QR code. Basta apontar o celular para ouvir a
+          história contada por quem viveu, com o riso, as pausas e o sotaque de
+          sempre.
+        </p>
+        {/* Prova real: a página e a voz não são ilustração. Só aqui a história leva nome. */}
+        <p className="text-pequeno mt-5 max-w-[44ch]">
+          Esta página é de verdade: a história e a voz são do Marcelo, que
+          chegou a Belo Horizonte em 1980. Aponte a câmera para o QR code, ou
+          toque no celular, para ouvir.
+        </p>
+      </div>
 
       <div
-        className="relative col-span-12 mt-6 pt-[64px] pb-[150px] md:mt-10 md:pb-[170px] xl:col-span-7 xl:col-start-6 xl:row-span-3 xl:row-start-1 xl:mt-0 xl:w-full xl:max-w-[max(600px,calc((100svh-290px)*1.38))] xl:justify-self-end xl:pt-[52px] xl:pb-[70px]"
+        className="relative col-span-12 mt-6 pt-[64px] pb-[220px] md:mt-10 md:pb-[170px] xl:col-span-7 xl:col-start-6 xl:row-span-3 xl:row-start-1 xl:mt-0 xl:w-full xl:max-w-[max(600px,calc((100svh-290px)*1.38))] xl:justify-self-end xl:pt-[52px] xl:pb-[70px]"
         data-entra="pagina"
         style={ordem(2)}
       >
@@ -65,29 +75,20 @@ export function AVoz() {
 
         <div className="relative w-[152%] -translate-x-[34%] md:w-full md:translate-x-0">
           <OpenBookSpread
-            foto={
-              existeEmPublic(IMAGES.antigaCasa)
-                ? {
-                    src: IMAGES.antigaCasa,
-                    alt: "Foto antiga em preto e branco de uma família numerosa reunida no quintal, ao lado de uma casa pequena e de uma árvore grande",
-                    objectPosition: "50% 62%",
-                  }
-                : undefined
-            }
-            pergunta="Como era a casa onde o senhor cresceu?"
-            numeral="VI"
-            titulo="A casa da Rua Bahia"
-            ano="1958"
+            pergunta="“Cheguei em Belo Horizonte em 1980. Era início de janeiro.”"
+            numeral="I"
+            titulo={TITULO}
+            ano="1980"
             paragrafos={PARAGRAFOS}
-            pagina={47}
-            qr={<QrCode />}
+            pagina={9}
+            qr={<QrCode url={new URL(audio.src, SITE_URL).toString()} />}
           />
           {/* Em primeiro plano, sobre o canto inferior direito do livro */}
           <PhoneAudioPlayer
-            titulo="A casa da Rua Bahia"
-            duracao="2:14"
+            titulo="Belo Horizonte, 1980"
+            duracao={audio.duracao}
             src={src}
-            className="absolute top-[calc(100%-110px)] right-[2%] w-[clamp(118px,18%,140px)] xl:top-[calc(100%-150px)]"
+            className="absolute top-[calc(100%-40px)] right-[2%] w-[clamp(118px,18%,140px)] md:top-[calc(100%-110px)] xl:top-[calc(100%-150px)]"
           />
         </div>
       </div>

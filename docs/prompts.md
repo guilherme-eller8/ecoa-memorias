@@ -10,7 +10,7 @@ Cole um prompt por sessão do Claude Code, na ordem. O CLAUDE.md carrega sozinho
 1. Gerar as 9 imagens de `docs/imagens.md` e salvar em `/public/images`. Elas precisam existir **antes** do Prompt 3, para o loop de screenshots julgar a página real e não placeholders.
 2. Aprovar ou trocar as copies marcadas **[aprovar]** em `docs/landing-spec.md` (H1, frase do hero, colofão).
 3. Confirmar o formato e o número de páginas do livro (hoje são placeholders: 21 × 21 cm, 60 páginas).
-4. Se der: gravar um áudio real de 20–40s, com autorização de quem gravou, e salvar em `/public/audio/amostra.mp3`.
+4. Se der: gravar um áudio real de 20–40s, com autorização de quem gravou, e salvar em `/public/audio/` (feito em 03/12: `marcelo-1980.mp3`, `AUDIOS` em `lib/config.ts`).
 5. Escrever o nome dos 10 primeiros compradores prováveis. Se a lista tiver menos de 20 nomes, o gargalo é a distribuição, não a página.
 
 ---

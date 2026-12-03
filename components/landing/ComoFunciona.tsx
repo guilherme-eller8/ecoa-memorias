@@ -30,7 +30,8 @@ const MOMENTOS: Momento[] = [
     colunas: "lg:col-span-3",
     largura: "max-w-[360px]",
     titulo: "O primeiro áudio.",
-    texto: "Grave uma conversa ou envie uma pergunta no WhatsApp do seu pai.",
+    texto:
+      "A Ecoa manda a primeira pergunta no WhatsApp do seu pai. Se preferirem, vocês também podem gravar uma conversa e mandar.",
     respiro: "lg:h-10",
     visual: (
       <WhatsAppChat

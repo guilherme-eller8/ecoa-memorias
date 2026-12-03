@@ -66,7 +66,7 @@ Livro aberto em página dupla, com curvatura sutil no centro e sombra da dobra (
 ### PhoneAudioPlayer
 Celular desenhado em CSS (moldura fina, levemente inclinado). Raiz com `data-ui`. Na tela:
 - título da história
-- botão de play (toca `/audio/amostra.mp3` se existir; se não, é só visual e o botão não aparece como ativo)
+- botão de play (toca o áudio da seção se o arquivo existir em `public/`; se não, é só visual e o botão não aparece como ativo)
 - barra de progresso
 - tempo
 
@@ -129,7 +129,7 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 
 | Título | Texto | Visual |
 |---|---|---|
-| "O primeiro áudio." | "Grave uma conversa ou envie uma pergunta no WhatsApp do seu pai." (03/12, do fundador) | WhatsAppChat: "Hoje", "Que bom que o senhor topou! Para começar: como o senhor conheceu a vó?" e a resposta em áudio de 4:07 |
+| "O primeiro áudio." | "A Ecoa manda a primeira pergunta no WhatsApp do seu pai. Se preferirem, vocês também podem gravar uma conversa e mandar." (03/12, à tarde: deixa claro quem pergunta, como o chat ao lado mostra) | WhatsAppChat: "Hoje", "Que bom que o senhor topou! Para começar: como o senhor conheceu a vó?" e a resposta em áudio de 4:07 |
 | "Cada história vira uma página." | "O áudio chega no mesmo dia ao grupo da família. Depois, volta editado por uma pessoa: a história inteira, com foto e o QR code que toca a voz." | `PaginaSolta`, duas folhas A5: à esquerda a foto `antiga-casamento`; à direita "I", o QR "ouça a voz", "Como conheci a sua avó", "1961" e três parágrafos. No celular, uma folha só com a foto dentro. |
 | "Vocês fecham, o livro chega." | "Depois da revisão de vocês, enviamos para a gráfica, e o livro de capa dura chega prontinho na casa de vocês!" (03/12, do fundador: aqui se vende como é, sem detalhe contratual) | BookCover vinho "Caminhos que percorri" (só do tablet para cima) |
 
@@ -139,14 +139,10 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - H2 (24/11): "Seus filhos vão ouvir o avô contar." (veio da antiga seção 2b; antes: "As histórias no papel. A voz, a um toque.")
 - Texto: "Cada capítulo traz um QR code. Basta apontar o celular para ouvir a história contada por quem viveu, com o riso, as pausas e o sotaque de sempre."
 - Composição:
-  - OpenBookSpread com foto `antiga-casa` à esquerda.
-  - À direita, "VI", "A casa da Rua Bahia", "1958" e 3 parágrafos curtos, em primeira pessoa e no tom de quem conta:
-    > A casa ficava no fim da Rua Bahia, depois da venda do seu Antônio. Tinha um quintal comprido, com uma mangueira que dava sombra para a rua inteira.
-    >
-    > Minha mãe acordava antes de todo mundo. O cheiro do café chegava no quarto antes dela, e era assim que a gente sabia que o dia tinha começado.
-    >
-    > Quando chovia, a gente juntava as bacias embaixo das goteiras e ficava ouvindo a música que elas faziam. Eu tinha nove anos e achava que aquela casa era o mundo inteiro.
-  - PhoneAudioPlayer em primeiro plano, sobrepondo o canto inferior direito do livro: "A casa da Rua Bahia · 2:14".
+  - (03/12) **Página real, voz real.** OpenBookSpread sem foto (a foto ilustrativa não é do Marcelo e não pode parecer que é): à esquerda, a primeira frase da gravação, "“Cheguei em Belo Horizonte em 1980. Era início de janeiro.”"; à direita, "I", "Um ano muito abençoado em Belo Horizonte", "1980" e os 3 parágrafos reais da história do Marcelo, como saíram no livro dele (texto em `components/landing/AVoz.tsx`).
+  - O QR da página é de verdade: abre `/audio/marcelo-1980.mp3` (`AUDIOS.marcelo`). O MP3 (0:27) junta quatro trechos da gravação original, na ordem da história, tirados do vídeo de apresentação nos momentos em que a trilha sai; sem música por baixo.
+  - PhoneAudioPlayer em primeiro plano, sobrepondo o canto inferior direito do livro: "Um ano muito abençoado em Belo Horizonte · 0:27", tocando o mesmo áudio.
+  - Abaixo do texto, pequeno: "Esta página é de verdade: a história e a voz são do Marcelo, que chegou a Belo Horizonte em 1980. Aponte a câmera para o QR code, ou toque no celular, para ouvir." (só aqui a história leva nome, porque não é ilustração)
   - Anotação em Caveat, com seta desenhada em SVG (traço de 2px), perto do QR: "aponte e ouça".
 - Mostrar só esta dupla. Nada de flipbook, sumário ou páginas adicionais.
 
@@ -170,9 +166,9 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - H2: "Edição de Natal 2026"
 
 À esquerda, o **colofão** (folha papel, recortada como as outras peças, sem linhas e sem caixa colorida), enxuto:
-- (03/12, à tarde) "R$ 38,92 por mês" no tamanho display ("por mês" no tamanho de destaque; `PRECO_LIVRO` / `MESES_DO_PLANO`); logo abaixo, em destaque peso 500, "No plano de um ano: R$ 467, cobrados de uma vez."; depois, "No Pix, ou em até 3x de R$ 155,67 sem juros no cartão. Em até 12x, com os juros da maquininha. Frete à parte." O mensal é referência, não parcela: nunca "12x de R$ 38,92", porque 12x tem juros.
+- (03/12, à tarde) "R$ 38,92 por mês" no tamanho display ("por mês" no tamanho de destaque; `PRECO_LIVRO` / `MESES_DO_PLANO`); logo abaixo, em destaque peso 500, "No plano de um ano: R$ 467, cobrados de uma vez."; depois, "No Pix, ou em até 3x de R$ 155,67 sem juros no cartão. Em até 12x, com os juros da maquininha. Frete à parte, pago só no envio." O mensal é referência, não parcela: nunca "12x de R$ 38,92", porque 12x tem juros.
 - (03/12, à tarde) Saíram "Desconto de Natal" e "Entre três irmãos…".
-- (2/11) Sem linha de exemplares extras: quem pedir recebe o contato da gráfica e encomenda direto, sem cobrança da Ecoa.
+- (03/12) Nenhuma menção a exemplares extras, na página nem nos Termos: se a família quiser, encomenda por conta própria, na gráfica que preferir.
 - (24/11) Sem escassez e sem prazo: "Só 10 vagas nesta edição…" e "São poucas porque…" saíram a pedido do fundador.
 - (03/12) A garantia da primeira página grátis saiu: o pagamento vem antes de tudo. A garantia agora é a devolução integral em até 30 dias do pagamento, se o livro ainda não foi impresso (`PRAZO_DEVOLUCAO_DIAS`).
 
@@ -182,7 +178,7 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - Sem preço de antes nem de depois. Nada de riscado nem "de R$ X por R$ Y".
 - Embaixo, o que o valor cobre em três tempos (três colunas no desktop, empilhados no resto), cada um com título no tamanho de destaque:
   - **"No começo"**: "Vocês escolhem as perguntas, ou usam as nossas." · "Até 30 dias para desistir, com devolução integral, se o livro ainda não foi impresso." (a garantia, em peso 500)
-  - **"Por até um ano"** (`PRAZO_PARA_CONTAR`): "As perguntas no WhatsApp, no ritmo de quem conta." · "O livro vai tomando forma com as histórias narradas e editadas numa qualidade superior, junto com o áudio real no QR code." · "Um grupo só da família, onde cada história chega no mesmo dia." · "As mensagens secretas da família, cada uma numa página, com QR code." · "Vocês decidem quando fechar o livro."
+  - **"Por até um ano"** (`PRAZO_PARA_CONTAR`): "As perguntas no WhatsApp, no ritmo de quem conta." · "Cada história escrita a partir da voz de quem conta, sem inventar nada: o que faltar vira pergunta para a próxima conversa." (03/12, à tarde: no lugar de "qualidade superior") · "Um grupo só da família, onde cada história chega no mesmo dia." · "As mensagens secretas da família, cada uma numa página, com QR code." · "Vocês decidem quando fechar o livro."
   - **"No fim"**: "O livro de capa dura A5 vertical, com páginas coloridas em papel couché fosco, fotos e um QR code que toca a voz." (o limite de 80 páginas e "de 10 a 20 histórias" ficam nos Termos e nas perguntas frequentes) · "A versão digital do livro e os áudios originais ficam com vocês."
 
 À direita, o formulário:
@@ -190,10 +186,10 @@ Prova de origem: não é depoimento de cliente (ainda não há), é por que a Ec
 - Campos:
   - "Seu nome"
   - "Seu WhatsApp" (máscara brasileira)
-  - Caixa de aceite obrigatória (2/11): "Li e aceito os Termos de Uso e a Política de Privacidade." (links para /termos e /privacidade em nova aba). Erro: "Para continuar, aceite os Termos e a Política de Privacidade." O lead grava a versão dos Termos (`TERMOS_VERSAO`) e a hora do aceite.
+  - (03/12) Sem caixa de aceite: o aviso fica na microcopy, abaixo do botão (ver abaixo). O lead continua gravando a versão dos Termos (`TERMOS_VERSAO`) e a hora do envio.
   - Honeypot invisível contra spam.
 - Botão (03/12): "Quero conversar" (não é `CTA_TEXTO`: este não leva ao pagamento)
-- Microcopy (2/11): "Nada é cobrado agora. Falamos com você só pelo WhatsApp." (03/12)
+- Microcopy (03/12): "Nada é cobrado agora. Falamos com você só pelo WhatsApp. Ao enviar, você concorda com os Termos de Uso e a Política de Privacidade." (links para /termos e /privacidade em nova aba)
 - Sucesso: o formulário é substituído por "Recebemos. Em breve falamos com você pelo WhatsApp." e um link secundário "Prefere falar agora? Abrir WhatsApp" (wa.me com a mensagem pré-preenchida abaixo).
 - Mensagem wa.me: "Olá! Quero começar o livro da Ecoa Memórias. Meu nome é [nome]."
 
@@ -210,11 +206,11 @@ Ordem: as objeções mais fortes primeiro (pagamento, desistência, depois do pr
 | Depois do prazo (3/12) | O que acontece depois de um ano? (`PRAZO_PARA_CONTAR`) | Um ano depois do pagamento, as perguntas param, e não dá mais para gravar nem editar histórias. A versão digital do livro e os áudios continuam com vocês. A impressão está incluída se vocês fecharem o livro em até um ano e três meses (`PRAZO_IMPRESSAO_INCLUSA`) depois do pagamento. Depois disso, ainda dá para imprimir: vocês pagam só a diferença do novo orçamento da gráfica. Se quiserem voltar a contar, dá para reabrir o livro por mais um ano, pelo preço em vigor na época. |
 | Tempo | Quanto tempo leva por dia? | Alguns minutos. Cada áudio costuma ter entre 2 e 5 minutos, e dá para responder quando quiser. |
 | WhatsApp | Quem conta as histórias precisa saber mexer no celular? | Se manda áudio no WhatsApp, já sabe tudo o que precisa. |
-| O presente | Como a pessoa fica sabendo do presente? | Quem dá a notícia é você, do seu jeito. Depois, enviamos uma mensagem de boas-vindas explicando como serão os próximos meses, e começamos quando a pessoa disser que topa. |
+| O presente | Como a pessoa fica sabendo do presente? | Quem dá a notícia é você, do seu jeito. Se quiser algo para entregar no dia, mandamos um cartão em PDF, com a capa do livro e um bilhete, para imprimir ou mostrar no celular (`scripts/cartao-presente.mjs`). O livro vai sendo feito ao longo do ano, com as histórias que a pessoa contar. Depois da notícia, enviamos uma mensagem de boas-vindas e começamos quando ela disser que topa. |
 | Seu trabalho | Vai dar trabalho para mim? | Não. Você escolhe as perguntas (ou deixa com a gente) e envia algumas fotos. Do resto cuidamos nós, inclusive das mensagens da família: você nos passa os contatos, e os convites e os lembretes ficam com a gente. |
 | Edição | Quem edita as histórias? Fica fiel ao que foi contado? | Uma pessoa ouve e edita cada história, sem perder o jeito de falar de quem conta. Nada é inventado: o livro só traz o que quem conta disse. A família lê tudo e pode pedir ajustes antes da impressão. O preço cobre até 80 páginas (`PAGINAS_LIVRO`), o que costuma dar de 10 a 20 histórias; se passar disso, as páginas a mais são orçadas com a gráfica e somadas antes de imprimir. |
-| Frete | Entregam em todo o Brasil? O frete está incluso? | Entregamos em todo o Brasil. O frete é à parte e calculado para o seu CEP. |
-| Os áudios | Com quem ficam os áudios? E os QR codes? | Os áudios originais são da família desde o primeiro dia. Usamos só para produzir o livro e guardamos enquanto a família quiser, para os QR codes continuarem tocando. |
+| Frete | Entregam em todo o Brasil? O frete está incluso? | Entregamos em todo o Brasil. O frete é à parte e pago só no envio do livro, pelo valor da entrega para o seu CEP. Avisamos o valor antes de enviar. |
+| Os áudios | Com quem ficam os áudios? E os QR codes? | Os áudios originais são da família desde o primeiro dia, e vocês recebem os arquivos. Usamos só para produzir o livro. Os QR codes não expiram: guardamos os áudios sem prazo, até a família pedir para apagar. |
 
 ## 10. Fecho
 - Seção curta em floresta. O único momento centralizado da página.

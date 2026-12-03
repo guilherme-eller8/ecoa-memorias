@@ -91,6 +91,7 @@ export async function registrarLead(
       ip_hash: ipHash,
       // O schema só deixa passar com a caixa marcada: aqui é o registro de qual versão foi aceita
       termos_versao: TERMOS_VERSAO,
+      // Sem caixa desde 03/12: o aviso dos Termos fica junto ao botão, e enviar é concordar
       aceite_em: new Date().toISOString(),
     });
     if (gravacao.error) throw gravacao.error;

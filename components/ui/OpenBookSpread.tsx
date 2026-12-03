@@ -7,7 +7,7 @@ type Capitulo = {
   miolo?: undefined;
   /** Foto antiga da página esquerda. Sem ela, a página abre o capítulo com a pergunta. */
   foto?: { src: string; alt: string; objectPosition?: string };
-  /** A pergunta que deu origem ao capítulo. */
+  /** A pergunta que deu origem ao capítulo, ou a primeira frase de quem conta (sem foto, abre a página esquerda). */
   pergunta: string;
   /** Numeral romano do capítulo (é do livro, não da página). */
   numeral: string;

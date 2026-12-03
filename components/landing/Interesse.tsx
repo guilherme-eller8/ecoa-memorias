@@ -4,7 +4,9 @@ import { Section } from "@/components/ui/Section";
 import {
   formatarParcela,
   formatarPreco,
+  FORMATO_LIVRO,
   FORMATO_NOME,
+  GRAMATURA_MIOLO,
   MESES_DO_PLANO,
   PAPEL_LIVRO,
   PARCELAS_MAX,
@@ -31,7 +33,7 @@ const TEMPOS: { titulo: string; itens: string[] }[] = [
     titulo: `Por até ${PRAZO_PARA_CONTAR}`,
     itens: [
       "As perguntas no WhatsApp, no ritmo de quem conta.",
-      "O livro vai tomando forma com as histórias narradas e editadas numa qualidade superior, junto com o áudio real no QR code.",
+      "Cada história escrita a partir da voz de quem conta, sem inventar nada: o que faltar vira pergunta para a próxima conversa.",
       "Um grupo só da família, onde cada história chega no mesmo dia.",
       "As mensagens secretas da família, cada uma numa página, com QR code.",
       "Vocês decidem quando fechar o livro.",
@@ -40,7 +42,8 @@ const TEMPOS: { titulo: string; itens: string[] }[] = [
   {
     titulo: "No fim",
     itens: [
-      `O livro de capa dura ${FORMATO_NOME}, com páginas coloridas em ${PAPEL_LIVRO}, fotos e um QR code que toca a voz.`,
+      `O livro de capa dura, ${FORMATO_NOME} (${FORMATO_LIVRO}), com páginas coloridas em ${PAPEL_LIVRO} ${GRAMATURA_MIOLO} e as fotos de vocês.`,
+      "Um QR code em cada história, que toca a voz e não expira.",
       "A versão digital do livro e os áudios originais ficam com vocês.",
     ],
   },
@@ -71,13 +74,13 @@ export function Interesse() {
               No plano de {PRAZO_PARA_CONTAR}: {formatarPreco()}, cobrados de
               uma vez.
             </p>
-            <p className="mt-3 max-w-[46ch]">
+            <p className="mt-3 max-w-[50ch]">
               No Pix, ou em até{" "}
               <span className="whitespace-nowrap">
                 {PARCELAS_SEM_JUROS}x de {formatarParcela()}
               </span>{" "}
               sem juros no cartão. Em até {PARCELAS_MAX}x, com os juros da
-              maquininha. Frete à parte.
+              maquininha. Frete à parte, pago só no envio.
             </p>
           </div>
           <div className="max-w-[44ch] lg:max-w-[30ch] lg:pb-1.5">

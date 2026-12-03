@@ -7,7 +7,7 @@ type PhoneAudioPlayerProps = {
   titulo: string;
   /** Duração exibida enquanto o áudio não carrega, ex. "2:14". */
   duracao: string;
-  /** Só quando /audio/amostra.mp3 existe; sem ele o player é visual e não toca. */
+  /** Só quando o arquivo existe em public/; sem ele o player é visual e não toca. */
   src?: string;
   className?: string;
 };

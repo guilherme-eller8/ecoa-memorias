@@ -19,7 +19,9 @@ Edição de Natal 2026:
 - Se seguir: até 1 ano, contado do pagamento, para contar as histórias, no ritmo de quem conta; a família decide quando fechar e imprimir. Sem renovação automática.
 - Depois do prazo: não se grava nem edita mais; a versão digital e os áudios ficam com a família. A impressão está no preço se o livro fechar em até 1 ano e 3 meses depois do pagamento; depois, novo orçamento da gráfica e a família paga só a diferença. Reabrir = novo período de 1 ano, pelo preço em vigor na época (sem garantia do preço atual).
 - Os R$ 467 cobrem o livro de até 80 páginas; páginas a mais são orçadas com a gráfica e somadas na impressão.
-- R$ 467 por livro. Exemplares extras: a família encomenda direto com a gráfica, sem cobrança da Ecoa.
+- R$ 467 por livro. Exemplares extras não são assunto da Ecoa: nenhuma menção na página nem nos Termos.
+- Os QR codes não expiram: os áudios ficam guardados sem prazo, até a família pedir para apagar.
+- Frete à parte, pago só no envio do livro, pelo valor da entrega para o CEP.
 
 ## Fase atual: venda por link de pagamento
 - O checkout é um link de pagamento externo (`CHECKOUT_URL`; vazio enquanto não configurado). O site não processa pagamento.
@@ -159,7 +161,7 @@ Leia a tabela "House rules" em `.claude/skills/design-taste-frontend/SKILL.md`. 
 - Português brasileiro, caloroso, frases curtas.
 - Para se referir de forma genérica a quem conta as histórias, use "quem conta".
 - O trocadilho com "ecoar" aparece no máximo uma vez na página.
-- Fotos são ilustrativas: nunca recebem nomes nem citações atribuídas. Exceção: as fotos reais dos livros dos avós do fundador (seção 2c), que não são ilustrativas.
+- Fotos são ilustrativas: nunca recebem nomes nem citações atribuídas. Exceções, por serem reais: as fotos dos livros dos avós do fundador (seção 2c) e a página e a voz do Marcelo na seção 5 (`AUDIOS.marcelo`).
 - Copy entre aspas na spec é final. Se quebrar a regra das 2 linhas, proponha o corte e pergunte; não reescreva sozinho.
 
 ## Como trabalhar
