@@ -9,6 +9,7 @@ import { Interesse } from "@/components/landing/Interesse";
 import { OsLivrosDosAvos } from "@/components/landing/OsLivrosDosAvos";
 import { Perguntas } from "@/components/landing/Perguntas";
 import { Rodape } from "@/components/landing/Rodape";
+import { WhatsAppFlutuante } from "@/components/ui/WhatsAppFlutuante";
 
 export default function Home() {
   return (
@@ -33,6 +34,7 @@ export default function Home() {
         <Fecho />
       </main>
       <Rodape />
+      <WhatsAppFlutuante />
     </div>
   );
 }

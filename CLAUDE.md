@@ -146,6 +146,7 @@ Leia a tabela "House rules" em `.claude/skills/design-taste-frontend/SKILL.md`. 
 
 ### As desta marca (texto; o lint não pega em português)
 - Emojis só dentro das simulações de WhatsApp, com moderação.
+- Exceção declarada (fundador, 03/12/2026): o botão redondo do WhatsApp no canto inferior direito (`components/ui/WhatsAppFlutuante.tsx`), com o verde e o desenho do WhatsApp e a sombra de camada. É o único elemento fixo de contato; não vira barra nem ganha outro botão fixo.
 - Contador regressivo, barra de urgência, "ÚLTIMAS VAGAS", pop-up, barra fixa de CTA no mobile, preço riscado, "de R$ X por R$ Y" com um preço anterior que nunca foi cobrado, selos de "100% seguro", setas apontando para botões.
 - Palavras: "transforme", "eternize", "inesquecível", "momentos únicos", "descubra", "revolucione", "incrível", "mágico", "jornada", "experiência".
 - "Não é só X, é Y"; trios rítmicos em todo parágrafo; mais de 3 travessões na página.
