@@ -46,9 +46,10 @@ export const CNPJ_PRONTO = !CNPJ.startsWith("00.000.000");
 // Depois do "gostei": até um ano para contar, no ritmo de quem conta. A família decide quando fechar
 // e imprimir. Sem renovação automática.
 export const PRAZO_PARA_CONTAR = "um ano"; // exibir como "até um ano"
-// A impressão está no preço se a família fechar o livro até este prazo (contado do mesmo início do
-// prazo para contar). Depois dele, a impressão continua garantida, com o reajuste que a gráfica aplicar.
-// Acabado o prazo para contar, não se grava nem edita mais; a família pode reabrir o livro (valor combinado).
+// A impressão (até PAGINAS_LIVRO páginas) está no preço se a família fechar o livro até este prazo, contado
+// do pagamento. Depois dele, pedimos novo orçamento à gráfica e somamos o reajuste. Páginas além de
+// PAGINAS_LIVRO são orçadas com a gráfica e somadas na impressão. Acabado o prazo para contar, não se grava
+// nem edita mais; reabrir é um novo período de um ano, pelo preço em vigor na época (sem garantia do atual).
 export const PRAZO_IMPRESSAO_INCLUSA = "um ano e três meses";
 // Residenciais (/residenciais): o piloto proposto na conversa presencial. Sem preço na página.
 export const PILOTO_MORADORES = { min: 3, max: 5 } as const;
